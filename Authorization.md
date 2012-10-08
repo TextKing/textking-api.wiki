@@ -1,0 +1,1 @@
+The TEXT**KING** API is using oAuth2 with the [Authorization Code Grant Workflow](http://tools.ietf.org/html/draft-ietf-oauth-v2-31#section-4.1) to authorize the access to the API.
