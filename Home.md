@@ -12,4 +12,5 @@ The TEXT**KING** API is a RESTful web service to access and manage translation p
 * [[Authorization and authentication]]
 * [[Using the service]]
 * [[Service endpoints]]
+* [[Usage samples]]
 
