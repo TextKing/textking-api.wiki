@@ -1,1 +1,1 @@
-Welcome to the textking-api wiki!
+[Authentication][Authentication]
