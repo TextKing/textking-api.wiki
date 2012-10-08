@@ -1,1 +1,1 @@
-[Authentication][Authentication]
+[Authorization with oAuth 2.0][Authorization]
