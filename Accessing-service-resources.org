@@ -42,24 +42,29 @@ Uploads the translation document for a job.
 *** [[Service/GET_Document][GET /project/{projectId}/job/{jobId}/document]]
 Downloads the translation document for a job.
 
-***[[Service/GET_Translation][GET /project/{projectId}/job/{jobId}/translation/{revision}]]
+*** [[Service/GET_Translation][GET /project/{projectId}/job/{jobId}/translation/{revision}]]
 Downloads the translated document for a job.
 
 ** Topics
-***[[Service/GET_Topics][GET /topics]]
+*** [[Service/GET_Topics][GET /topics]]
 Returns a collection of all available topics.
 
-***[[Service/GET_Topic][GET /topic/{topicId}]]
+*** [[Service/GET_Topic][GET /topic/{topicId}]]
 Returns a specific topics.
 
 ** Languages
-***[[Service/GET_SourceLanguages][GET /languages/source]]
+*** [[Service/GET_SourceLanguages][GET /languages/source]]
 Returns a collection of all languages, that are available as source languages on TEXTKING.
 
-***[[Service/GET_TargetLanguages][GET /languages/target]]
+*** [[Service/GET_TargetLanguages][GET /languages/target]]
 Returns a collection of all languages, that are available as target languages on TEXTKING.
 
-***[[Service/GET_Language][GET /language/{languageId}]]
+*** [[Service/GET_Language][GET /language/{languageId}]]
 Returns a specific language.
 
 ** Account
+*** [[Service/GET_Account_Addresses][GET /account/addresses]]
+Returns the list of billing addresses of the current customer.
+
+*** [[Service/GET_Account_Address][GET /account/address/{addressId}]]
+Returns a specific billing addresses of the current customer.
