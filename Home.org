@@ -1,4 +1,4 @@
-The TEXT**KING** API is a RESTful web service to access and manage translation projects on [textking.com](http://www.textking.com). 
+The TEXTKING API is a RESTful web service to access and manage translation projects on [[http://www.textking.com][textking.com]]. 
 
 ## Use cases
 * Get information about your prepared, running and completed translation projects.
@@ -13,4 +13,3 @@ The TEXT**KING** API is a RESTful web service to access and manage translation p
 * [[Using the service]]
 * [[Service endpoints]]
 * [[Usage samples]]
-
