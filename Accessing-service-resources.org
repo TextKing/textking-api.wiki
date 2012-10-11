@@ -3,15 +3,35 @@ You can access all the resource below via the base URL https://api.textking.com/
 
 ** Projects
 *** [[Service/GET_Projects][GET /projects]]
-Returns a list of projects.
+Returns a collection of projects.
 
-*** [[Service/POST_Projects][POST /projects]]
-Create a new project.
-
-*** [[Service/GET_Project][POST /project/{projectId}]]
+*** [[Service/GET_Project][GET /project/{projectId}]]
 Returns a specific project.
 
+*** [[Service/POST_Projects][POST /projects]]
+Creates a new project and returns the result.
+
 *** [[Service/PUT_Project][PUT /project/{projectId}]]
-Update 
+Updates a specific project or changes its status.
+
+*** [[Service/DELETE_Project][DELETE /project/{projectId}]]
+Deletes a specific project.
+
+*** [[Service/GET_LineItems][GET /project/{projectId}/lineitems]]
+Returns a collection of line items for a project.
 
 ** Jobs
+*** [[Service/GET_Jobs][GET /project/{projectId}/jobs]]
+Returns a collection of jobs for a project.
+
+*** [[Service/GET_Job][GET /project/{projectId}/job/{jobId}]]
+Returns a specific job.
+
+*** [[Service/POST_Jobs][POST /project/{projectId}/jobs]]
+Creates a new job for a project and returns the result.
+
+*** [[Service/PUT_Job][PUT /project/{projectId}/job/{jobId}]]
+Updates a specific job.
+
+*** [[Service/DELETE_Job][DELETE /project/{projectId}/job/{jobId}]]
+Deletes a specific job.
