@@ -68,5 +68,35 @@ Example response:
 
 The =token_type= is always =bearer=. Both =expires_in= and =refresh_token= will not be present if you used the =offline_access=1= parameter. Otherwise =expires_in= specifies the lifetime of you access token in seconds.
 
-You should store both the access token and the refresh token securely inside you application.
+You should store both the access token and the refresh token securely inside your application.
 
+** Step 3a: Refresh an expired access token
+If your access token has expired, you can use the refresh token to obtain a new access token. For this send a POST request to https://www.textking.com/oauth/token, whith the following parameters encoded in the request body as "application/x-www-form-urlencoded":
+
+|Parameter|Description|
+|-+-|
+|grant_type|Always =refresh_token= |
+|refresh_token|The refresh token|
+
+Example request:
+#+BEGIN_EXAMPLE
+POST /oauth/token HTTP/1.1
+Host: www.textking.com
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=refresh_token&refresh_token=W1fl!IAAAAJBy7kE3DsBljtNo...sGq-pbLIsqLGfshaLISQnT8vcWwqL8Wg
+#+END_EXAMPLE
+
+The response to this request is similar to the response in step 3.
+
+** Step 4: Perform API requests
+You can now use the the access token to perform API requests. To authenticate against the server, you have to add an =Authorization= HTTP header containing the access token to every API request as shown below:
+
+#+BEGIN_EXAMPLE
+GET /v1/projects HTTP/1.1
+Host: api.textking.com
+Accept: application/json
+Authorization: Bearer gAAAAMmcvm7glkOV4YJCJZZgcP...peHW7lDbtJCtCQcNE7ui40D7gfe3ybaU
+#+END_EXAMPLE
+
+If the Authorization header is missing or invalid the service will respond with a status code 403 Forbidden. See [[Using-the-service][Using the service]] for more details on using the service itself.
