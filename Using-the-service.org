@@ -13,6 +13,7 @@ Similar to selecting the data format you can select the language in which locali
 #+BEGIN_EXAMPLE
 GET /v1/topics?per_page=2 HTTP/1.1
 Host: api.textking.com
+Authorization: Bearer youraccesstokenhere
 Accept: application/json
 Accept-Language: de
 #+END_EXAMPLE
@@ -59,7 +60,30 @@ JSON response:
     ]
 }
 #+END_EXAMPLE
+
 ** Error handling
+In case of an error the service will return a HTTP error code together with a error detail object containing more information. The errors depend on the resource endpoint and are described for each endpoint in the documentation. There are also a couple of general errors:
+
+|HTTP Status Code|Description|
+|-+-|
+|401 Unauthorized|The =Authorization= is missing or the access token is invalid|
+|404 Not Found|The requested resource was not found|
+|406 Not Acceptable|The content type specified by the =Accept= header is not supported|
+
+The format of the error response can be either JSON or XML, depending on the =Accept= header format. Sample JSON error:
+
+#+BEGIN_EXAMPLE
+{
+    "description": "Missing access token."
+}
+#+END_EXAMPLE
+
+And the same error in XML format:
+#+BEGIN_EXAMPLE
+<error xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://api.textking.dev/v1/">
+    <description>Missing access token.</description>
+</error>
+#+END_EXAMPLE
 
 ** CORS
 The TEXTKING API supports CORS (Cross Origin Resource Sharing).
