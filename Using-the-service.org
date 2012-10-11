@@ -1,0 +1,65 @@
+*Using the service
+** Accessing the service
+All requests to the TEXTKING Rest Service are below the base URL https://api.textking.com/v1, where =v1= specifies the version of the service.
+
+** Selecting the data format
+The TEXTKING API supports both JSON and XML as a data format. You should always include an =Accept= HTTP header to specify the format you want to use. For JSON use =Accept: application/json=, for XML use =Accept: application/xml=.
+
+If you pass data to the service, e.g. to create a new project, you should also pass your data either in JSON or XML format and specify the data format with the =Content-Type= header.
+
+** Selecting the response language
+Similar to selecting the data format you can select the language in which localized resources are returned. Some resources, such as language and topic names, are available in multiple languages (English and German at the moment). To select the language, include the =Accept-Language= HTTP header in your request. E.g. the following request will return the first two topics in German:
+
+#+BEGIN_EXAMPLE
+GET /v1/topics?per_page=2 HTTP/1.1
+Host: api.textking.com
+Accept: application/json
+Accept-Language: de
+#+END_EXAMPLE
+
+JSON response:
+#+BEGIN_EXAMPLE
+{
+    "items": [
+        {
+            "id": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
+            "name": "Allgemein",
+            "localization_language": "deu",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.dev/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
+                }
+            ]
+        },
+        {
+            "id": "c68cd090-a5ae-4b5e-b514-f70046177844",
+            "name": "Bauwesen, Immobilien",
+            "localization_language": "deu",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.dev/v1/topic/c68cd090-a5ae-4b5e-b514-f70046177844"
+                }
+            ]
+        }
+    ],
+    "page": 1,
+    "per_page": 2,
+    "total": 15,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.textking.dev/v1/topics?page=1&per_page=2"
+        },
+        {
+            "rel": "next",
+            "href": "https://api.textking.dev/v1/topics?page=2&per_page=2"
+        }
+    ]
+}
+#+END_EXAMPLE
+** Error handling
+
+** CORS
+The TEXTKING API supports CORS (Cross Origin Resource Sharing).
