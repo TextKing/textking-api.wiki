@@ -1,0 +1,34 @@
+* Authorization and authentication
+The TEXTKING API is using oAuth 2.0 with the [Authorization Code Grant Workflow](http://tools.ietf.org/html/draft-ietf-oauth-v2-31#section-4.1) to authorize access to the API. In order for your application to access the API, you have to follow a simple 4-steps process:
+
+ 1. Register your application and obtain an app ID.
+ 2. Let the user authorize the API access through your application.
+ 3. Using the authorization obtain an access token and store it in your application.
+ 4. Use the access token to perform API requests.
+
+** Step 1: Register your application
+Go to [[https://www.textking.com][www.textking.com]] and log into your user account. If you have no account yet, you can create a new one. When logged in you can access the [API Configuration](https://www.textking.com/customer/api) under "My Data".
+
+Click on "Register new application" and add a name for your new application. The newly registered application will show up in the list together with a new App ID and App Secret. You will need the ID and the Secret in the following steps.
+
+** Step 2: Authorize access to the API
+Inside your application if the user wants to access the API for the first time, you have to let him authorize the access to his TEXT*KING* account. To do so, the application should redirect the user to the URL http://www.textking.com/oauth/authorize with the following query string parameters:
+
+|Parameter|Description|
+|-+-|
+|response_type|Always =code= |
+|client_id|The App ID (see step 1)|
+|redirect_uri|The user will be redirected to this callback URL after he authorized your app.|
+|state|OPTIONAL An opaque value used by the client to maintain state between the request and callback.  The authorization server includes this value when redirecting the user-agent back to the client.  The parameter SHOULD be used for preventing cross-site request forgery|
+
+Example authorize URL:
+#+BEGIN_EXAMPLE
+https://www.textking.com/oauth/authorize?response_type=code&client_id=afcf6642-019b-45f8-b6c6-d00c1f73931b&redirect_uri=https://example.com/myapp/authorize_response&state=anyrandomstring
+#+END_EXAMPLE
+
+After successful authorization the user will be redirected to the callback URL specified by you with the =redirect_uri= parameter. TEXTKING will pass two parameters to this URL, =code= and =state=. =code= will include the authorization code you need in the next step to get access to the API. =state= will be exactly the string you passed in your original request. This can be used to verify that the call to your callback URL really belongs to your original request.
+
+Example callback:
+#+BEGIN_EXAMPLE
+https://example.com/myapp/authorize_response?code=CC0M%21IAAAAMrtH3Mow...E91o0Q_I1aHlF&state=anyrandomstring
+#+END_EXAMPLE
