@@ -5,6 +5,7 @@ Creates a new project with the state =prepared= and returns the result. When cre
 
  - =name=: The project name (required, can be any non-empty string).
  - =due_date=: The due date of your project.
+ - =billing_address=: ID of the billing address, see [[GET-Account_Addresses][GET /account/addresses]]
  - =coupon_name=: Redeem a TEXTKING coupon.
  - =affiliate_id=: Set your TEXTKING Affiliate ID, if you have one.
 
