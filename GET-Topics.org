@@ -1,5 +1,5 @@
-* GET /languages/target
-Request: =GET GET /languages/target=
+* GET /topics
+Request: =GET GET /topics=
 
 Returns a collection of all topic areas supported by TEXTKING.
 
