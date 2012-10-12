@@ -66,9 +66,9 @@ In case of an error the service will return a HTTP error code together with a er
 
 |HTTP Status Code|Description|
 |-+-|
-|401 Unauthorized|The =Authorization= is missing or the access token is invalid|
-|404 Not Found|The requested resource was not found|
-|406 Not Acceptable|The content type specified by the =Accept= header is not supported|
+|401 Unauthorized|The =Authorization= is missing or the access token is invalid.|
+|404 Not Found|The requested resource was not found.|
+|406 Not Acceptable|The content type specified by the =Accept= header is not supported.|
 
 The format of the error response can be either JSON or XML, depending on the =Accept= header format. Sample JSON error:
 
