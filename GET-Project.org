@@ -12,9 +12,9 @@ Returns a single project with the given ID.
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|200 Ok|Successful request|
-|400 Bad Request|The project ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]]|
-|404 Not Found|The project with the given ID does not exist|
+|200 Ok|Successful request.|
+|400 Bad Request|The project ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
+|404 Not Found|The project with the given ID does not exist.|
 
 ** Example
 Load the project with the ID =9f7f369f-670b-4bc0-8925-0344bfb68b70=:
