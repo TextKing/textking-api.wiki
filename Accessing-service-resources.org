@@ -2,7 +2,7 @@
 You can access all the resource below via the base URL https://api.textking.com/v1.
 
 ** Projects
-*** [[GET_Projects][GET /projects]]
+*** [[GET-projects][GET /projects]]
 Returns a collection of projects.
 
 *** [[GET_Project][GET /project/{projectId}]]
