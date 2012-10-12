@@ -14,10 +14,10 @@ Creates a new project and returns the result.
 *** [[PUT-Project][PUT /project/{projectId}]]
 Updates an existing project with the given ID or changes its state.
 
-*** [[DELETE-project][DELETE /project/{projectId}]]
+*** [[DELETE-Project][DELETE /project/{projectId}]]
 Deletes an existing project with the given ID.
 
-*** [[GET-LineItems][GET /project/{projectId}/line-items]]
+*** [[GET-Line-Items][GET /project/{projectId}/line-items]]
 Returns a collection of line items for a project.
 
 ** Jobs
@@ -53,18 +53,18 @@ Returns a collection of all available topics.
 Returns a single topic with the given ID.
 
 ** Languages
-*** [[GET-SourceLanguages][GET /languages/source]]
+*** [[GET-Source-Languages][GET /languages/source]]
 Returns a collection of all source languages supported by TEXTKING.
 
-*** [[GET-TargetLanguages][GET /languages/target]]
+*** [[GET-Target-Languages][GET /languages/target]]
 Returns a collection of all target languages supported by TEXTKING.
 
 *** [[GET-Language][GET /language/{languageCode}]]
 Returns a single language with the given language code.
 
 ** Account
-*** [[GET-Account_Addresses][GET /account/addresses]]
+*** [[GET-Account-Addresses][GET /account/addresses]]
 Returns the list of billing addresses of the current customer.
 
-*** [[GET-Account_Address][GET /account/address/{addressId}]]
+*** [[GET-Account-Address][GET /account/address/{addressId}]]
 Returns a single billing addresses of the current customer with the given ID.
