@@ -20,7 +20,7 @@ Creates a new project with the state =prepared= and returns the result in the re
 |HTTP status|Description|
 |-+-|
 |201 Created|The project was successfully created, the =Content-Location= header contains the URI of the created project|
-|400 Bad Request|The input data was incomplete or contained errors.|
+|400 Bad Request|The input data was incomplete or contained errors|
 
 ** Example
 Create a new project with the name "My Translation Project" and the due date November 16th 2012:
