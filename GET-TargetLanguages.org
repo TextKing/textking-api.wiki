@@ -14,7 +14,7 @@ Returns a collection of all target languages supported by TEXTKING.
 |-+-|
 |Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
-|Accept-Language|The language in which the localized language codes are returned. Currently the API supports =de= and =en= as valid language codes.|
+|Accept-Language|The language in which the localized language names are returned. Currently the API supports =de= and =en= as valid language codes.|
 
 ** Response status codes
 |HTTP status|Description|
