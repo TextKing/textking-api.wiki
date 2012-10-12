@@ -27,6 +27,10 @@ Authorize: Bearer youraccesstoken
 
 Response:
 #+BEGIN_EXAMPLE
+Status code: 200 Ok
+
+Content-Type: application/json; charset=utf-8
+
 {
     "id": "9f7f369f-670b-4bc0-8925-0344bfb68b70",
     "number": "EN1216954",
@@ -45,19 +49,19 @@ Response:
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70"
+            "href": "https://api.textking.com/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70"
         },
         {
             "rel": "urn:textking:jobs",
-            "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/jobs"
+            "href": "https://api.textking.com/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/jobs"
         },
         {
             "rel": "urn:textking:line_items",
-            "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/line-items"
+            "href": "https://api.textking.com/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/line-items"
         },
         {
             "rel": "urn:textking:billing_address",
-            "href": "https://api.textking.dev/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+            "href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
         }
     ]
 }
