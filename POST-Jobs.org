@@ -28,17 +28,23 @@ When creating a new job you can set the following attributes:
 |404 Not Found|The project with the given ID does not exist.|
 
 ** Example
-Create a new project with the name "My Translation Project" and the due date November 16th 2012:
+Add a new job for German to English translation to the project with the ID =bc141454-5949-401b-9c05-7591ee2f5624=. The job should be translated and corrected and has the topic "General".
+
 #+BEGIN_EXAMPLE
-POST /v1/projects HTTP/1.1
+POST /v1/project/bc141454-5949-401b-9c05-7591ee2f5624/jobs HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Content-Type: application/json
 Authorize: Bearer youraccesstoken
 
 {
-    "name": "My Translation Project",
-    "due_date": "2012-11-16"
+    "name": "My new translation job DE -> EN",
+    "source_language": "deu",
+    "target_language": "eng",
+    "quality": "translation-and-correction",
+    "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
+    "briefing": "Some remarks for the translator",
+    "is_active": true,
 }
 #+END_EXAMPLE
 
@@ -46,40 +52,35 @@ Response:
 #+BEGIN_EXAMPLE
 HTTP/1.1 201 Created
 Content-Type: application/json; charset=utf-8
-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2
-Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2
+Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679
+Content-Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679
 
 {
-    "id": "29163f4f-7c8f-4baf-adf3-753c1df429c2",
+    "id": "3bfaa57a-7385-4fec-ae1a-ba2c6bea5679",
     "number": null,
-    "name": "My Translation Project",
-    "due_date": "2012-11-16T00:00:00",
-    "state": "prepared",
-    "currency": "EUR",
+    "name": "My new translation job DE -> EN",
+    "source_language": "deu",
+    "target_language": "eng",
+    "quality": "translation",
+    "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
+    "briefing": "Some remarks for the translator",
+    "state": "new",
+    "words": null,
     "net_price": null,
-    "vat": null,
-    "coupon_name": null,
-    "coupon_value": null,
-    "discount_customer": null,
-    "discount_project": null,
-    "affiliate_id": null,
-    "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
+    "currency": null,
+    "is_active": true,
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2"
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679"
         },
         {
-            "rel": "urn:textking:jobs",
-            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/jobs"
+            "rel": "urn:textking:project",
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624"
         },
         {
-            "rel": "urn:textking:line_items",
-            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/line-items"
-        },
-        {
-            "rel": "urn:textking:billing_address",
-            "href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+            "rel": "urn:textking:topic",
+            "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
         }
     ]
 }
