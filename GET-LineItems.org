@@ -1,7 +1,7 @@
 * GET /project/{projectId}/line-items
 Request: =GET /project/{projectId}/line-items=
 
-Returns a collection of additional line items for a project. Additional line items will be included for a project, if TEXTKING is offering additional services, e.g. express delivery, for the project despite translation jobs. Currently you can not request additional services via the API, but projects created by you by the TEXTKING sales team will probably contain additional line items.
+Returns a collection of additional line items for a project. Additional line items will be included for a project, if TEXTKING is offering additional services, e.g. express delivery, for the project despite translation jobs. Currently you can not request additional services via the API, but projects created for you by the TEXTKING sales team will probably contain additional line items.
 
 ** Query parameters
 |Parameter|Description|
