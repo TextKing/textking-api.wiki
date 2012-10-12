@@ -19,7 +19,7 @@ Returns a collection of projects of the authorized user.
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|200 Ok|Successful request|
+|200 Ok|Successful request.|
 
 ** Example
 Load the first two projects with the status =prepared=:
