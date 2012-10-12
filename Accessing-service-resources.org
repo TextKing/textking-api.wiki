@@ -2,69 +2,69 @@
 You can access all the resource below via the base URL https://api.textking.com/v1.
 
 ** Projects
-*** [[Service/GET_Projects][GET /projects]]
+*** [[GET_Projects][GET /projects]]
 Returns a collection of projects.
 
-*** [[Service/GET_Project][GET /project/{projectId}]]
+*** [[GET_Project][GET /project/{projectId}]]
 Returns a specific project.
 
-*** [[Service/POST_Projects][POST /projects]]
+*** [[POST_Projects][POST /projects]]
 Creates a new project and returns the result.
 
-*** [[Service/PUT_Project][PUT /project/{projectId}]]
+*** [[PUT_Project][PUT /project/{projectId}]]
 Updates a specific project or changes its status.
 
-*** [[Service/DELETE_Project][DELETE /project/{projectId}]]
+*** [[DELETE_Project][DELETE /project/{projectId}]]
 Deletes a specific project.
 
-*** [[Service/GET_LineItems][GET /project/{projectId}/lineitems]]
+*** [[GET_LineItems][GET /project/{projectId}/lineitems]]
 Returns a collection of line items for a project.
 
 ** Jobs
-*** [[Service/GET_Jobs][GET /project/{projectId}/jobs]]
+*** [[GET_Jobs][GET /project/{projectId}/jobs]]
 Returns a collection of jobs for a project.
 
-*** [[Service/GET_Job][GET /project/{projectId}/job/{jobId}]]
+*** [[GET_Job][GET /project/{projectId}/job/{jobId}]]
 Returns a specific job.
 
-*** [[Service/POST_Jobs][POST /project/{projectId}/jobs]]
+*** [[POST_Jobs][POST /project/{projectId}/jobs]]
 Creates a new job for a project and returns the result.
 
-*** [[Service/PUT_Job][PUT /project/{projectId}/job/{jobId}]]
+*** [[PUT_Job][PUT /project/{projectId}/job/{jobId}]]
 Updates a specific job.
 
-*** [[Service/DELETE_Job][DELETE /project/{projectId}/job/{jobId}]]
+*** [[DELETE_Job][DELETE /project/{projectId}/job/{jobId}]]
 Deletes a specific job.
 
-*** [[Service/POST_Document][POST /project/{projectId}/job/{jobId}/document/{documentName}]]
+*** [[POST_Document][POST /project/{projectId}/job/{jobId}/document/{documentName}]]
 Uploads the translation document for a job.
 
-*** [[Service/GET_Document][GET /project/{projectId}/job/{jobId}/document]]
+*** [[GET_Document][GET /project/{projectId}/job/{jobId}/document]]
 Downloads the translation document for a job.
 
-*** [[Service/GET_Translation][GET /project/{projectId}/job/{jobId}/translation/{revision}]]
+*** [[GET_Translation][GET /project/{projectId}/job/{jobId}/translation/{revision}]]
 Downloads the translated document for a job.
 
 ** Topics
-*** [[Service/GET_Topics][GET /topics]]
+*** [[GET_Topics][GET /topics]]
 Returns a collection of all available topics.
 
-*** [[Service/GET_Topic][GET /topic/{topicId}]]
+*** [[GET_Topic][GET /topic/{topicId}]]
 Returns a specific topics.
 
 ** Languages
-*** [[Service/GET_SourceLanguages][GET /languages/source]]
+*** [[GET_SourceLanguages][GET /languages/source]]
 Returns a collection of all languages, that are available as source languages on TEXTKING.
 
-*** [[Service/GET_TargetLanguages][GET /languages/target]]
+*** [[GET_TargetLanguages][GET /languages/target]]
 Returns a collection of all languages, that are available as target languages on TEXTKING.
 
-*** [[Service/GET_Language][GET /language/{languageId}]]
+*** [[GET_Language][GET /language/{languageId}]]
 Returns a specific language.
 
 ** Account
-*** [[Service/GET_Account_Addresses][GET /account/addresses]]
+*** [[GET_Account_Addresses][GET /account/addresses]]
 Returns the list of billing addresses of the current customer.
 
-*** [[Service/GET_Account_Address][GET /account/address/{addressId}]]
+*** [[GET_Account_Address][GET /account/address/{addressId}]]
 Returns a specific billing addresses of the current customer.
