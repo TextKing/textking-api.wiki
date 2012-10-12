@@ -19,6 +19,8 @@ Returns a collection of additional line items for a project. Additional line ite
 |HTTP status|Description|
 |-+-|
 |200 Ok|Successful request.|
+|400 Bad Request|The project ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
+|404 Not Found|The project with the given ID does not exist.|
 
 ** Example
 Load the additional line items for the project with the ID =74114f98-49fd-488c-a244-701d2683bc6d=:
