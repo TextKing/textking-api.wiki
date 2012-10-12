@@ -59,7 +59,7 @@ Content-Type: application/json; charset=utf-8
                 }
             ]
         },
-		{
+        {
             "id": "F908A6AB-E91D-4DF2-AE3B-32E983E67E95",
             "company": "TEXTKING AG",
             "vat_number": "DE280599152",
