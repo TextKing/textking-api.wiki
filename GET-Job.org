@@ -17,9 +17,9 @@ Returns a single job with the given ID for a specific project.
 |404 Not Found|The job or project with the given ID does not exist.|
 
 ** Example
-Load the job with the ID =a1f3b955-1bda-462e-91e7-22e8981333cc= for the project with the ID =bc141454-5949-401b-9c05-7591ee2f562=:
+Load the job with the ID =d0c30471-7c70-45d4-bcc1-a7773cb352b= for the project with the ID =bc141454-5949-401b-9c05-7591ee2f562=:
 #+BEGIN_EXAMPLE
-GET /v1/project/bc141454-5949-401b-9c05-7591ee2f562/job/a1f3b955-1bda-462e-91e7-22e8981333cc HTTP/1.1
+GET /v1/project/bc141454-5949-401b-9c05-7591ee2f562/job/d0c30471-7c70-45d4-bcc1-a7773cb352b HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Authorize: Bearer youraccesstoken
@@ -31,5 +31,40 @@ HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
 
 {
+    "id": "d0c30471-7c70-45d4-bcc1-a7773cb352bd",
+    "number": "EN1216947-01",
+    "name": "Alice-de.docx German > English",
+    "source_language": "deu",
+    "target_language": "eng",
+    "quality": "translation",
+    "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
+    "briefing": null,
+    "state": "translation-delivered",
+    "words": 2,
+    "net_price": 0.22,
+    "currency": "EUR",
+    "is_active": true,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd"
+        },
+        {
+            "rel": "urn:textking:project",
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624"
+        },
+        {
+            "rel": "urn:textking:document",
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/document"
+        },
+        {
+            "rel": "urn:textking:translation",
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/translation/7"
+        },
+        {
+            "rel": "urn:textking:topic",
+            "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
+        }
+    ]
 }
 #+END_EXAMPLE
