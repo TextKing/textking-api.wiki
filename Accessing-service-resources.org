@@ -1,5 +1,5 @@
 * Service endpoints
-You can access all the resource below via the base URL https://api.textking.com/v1.
+You can access all the resource below via the base URL [[https://api.textking.com/v1]].
 
 ** Projects
 *** [[GET-Projects][GET /projects]]
