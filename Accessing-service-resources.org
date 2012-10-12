@@ -3,10 +3,10 @@ You can access all the resource below via the base URL https://api.textking.com/
 
 ** Projects
 *** [[GET-Projects][GET /projects]]
-Returns a collection of projects.
+Returns a collection of projects of the authorized user.
 
 *** [[GET-Project][GET /project/{projectId}]]
-Returns a specific project.
+Returns a single project with the given ID.
 
 *** [[POST-Projects][POST /projects]]
 Creates a new project and returns the result.
