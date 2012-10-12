@@ -1,9 +1,18 @@
 * GET /projects
 
+
 ** Query parameters
 |Parameter|Description|
 |-+-|
 |page||
 |per_page||
 |status|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
+
+** Example
+#+BEGIN_EXAMPLE
+GET /v1/projects?status=prepared&per_page=2 HTTP/1.1
+Host: api.textking.com
+Accept: application/json
+Authorize: Bearer youraccesstoken
+#+END_EXAMPLE
 
