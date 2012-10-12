@@ -8,6 +8,7 @@ Returns a single language with the given [[http://www.loc.gov/standards/iso639-2
 |-+-|
 |Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
+|Accept-Language|The language in which the localized language name is returned. Currently the API supports =de= and =en= as valid language codes.|
 
 ** Response status codes
 |HTTP status|Description|
