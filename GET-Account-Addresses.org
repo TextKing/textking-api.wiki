@@ -58,6 +58,25 @@ Content-Type: application/json; charset=utf-8
                     "href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
                 }
             ]
+        },
+		{
+            "id": "F908A6AB-E91D-4DF2-AE3B-32E983E67E95",
+            "company": "TEXTKING AG",
+            "vat_number": "DE280599152",
+            "street": "Hauptstrasse 17",
+            "zip": "8598",
+            "city": "Bottighofen",
+            "country": "CH",
+            "firstname": "Philipp",
+            "lastname": "Wolfer",
+            "gender": "male",
+            "is_default": false,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.com/v1/account/address/F908A6AB-E91D-4DF2-AE3B-32E983E67E95"
+                }
+            ]
         }
     ],
     "links": [
