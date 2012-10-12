@@ -25,6 +25,7 @@ When creating a new job you can set the following attributes:
 |-+-|
 |201 Created|The project was successfully created, the =Content-Location= header contains the URI of the created project.|
 |400 Bad Request|The input data was incomplete or contained errors.|
+|403 Forbidden|You are not allowed to update the job, e.g. when the project’s state is not prepared.|
 |404 Not Found|The project with the given ID does not exist.|
 
 ** Example
