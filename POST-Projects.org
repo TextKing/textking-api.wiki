@@ -12,6 +12,7 @@ Creates a new project with the state =prepared= and returns the result. When cre
 |Header|Description|
 |-+-|
 |Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Accept| =application/json= or =application/xml= |
 |Content-Type| The content type of the posted data (=application/json= or =application/xml=)|
 
 ** Response status codes
