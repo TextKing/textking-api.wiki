@@ -1,0 +1,9 @@
+* GET /projects
+
+** Query parameters
+|Parameter|Description|
+|-+-|
+|page||
+|per_page||
+|status|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
+
