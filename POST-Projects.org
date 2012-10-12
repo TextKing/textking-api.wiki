@@ -1,7 +1,7 @@
 * POST /projects
 Request: =POST /projects=
 
-Creates a new project with the state =prepared= and returns the result. When creating a new project you can set the following attributes:
+Creates a new project with the state =prepared= and returns the result in the response body. When creating a new project you can set the following attributes:
 
  - =name=: The project name (required, can be any non-empty string).
  - =due_date=: The due date of your project.
