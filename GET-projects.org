@@ -4,15 +4,104 @@
 ** Query parameters
 |Parameter|Description|
 |-+-|
+|per_page|Number of entries to return per request. Defaults to 100.|
 |page||
-|per_page||
-|status|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
+|state|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
 
 ** Example
+Load the first two projects with the status =prepared=:
 #+BEGIN_EXAMPLE
-GET /v1/projects?status=prepared&per_page=2 HTTP/1.1
+GET /v1/projects?state=prepared&per_page=2 HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Authorize: Bearer youraccesstoken
 #+END_EXAMPLE
 
+Response:
+#+BEGIN_EXAMPLE
+{
+    "page": 1,
+    "per_page": 2,
+    "total": 16,
+    "items": [
+        {
+            "id": "19fe745b-3dcb-41dc-9f42-e01b3fe9f3ca",
+            "number": null,
+            "name": "My Translation Project",
+            "due_date": null,
+            "state": "prepared",
+            "currency": "EUR",
+            "net_price": 432.4,
+            "vat": 8,
+            "coupon_name": null,
+            "coupon_value": null,
+            "discount_customer": 0,
+            "discount_project": 0,
+            "affiliate_id": "api-test",
+            "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.dev/v1/project/19fe745b-3dcb-41dc-9f42-e01b3fe9f3ca"
+                },
+                {
+                    "rel": "urn:textking:jobs",
+                    "href": "https://api.textking.dev/v1/project/19fe745b-3dcb-41dc-9f42-e01b3fe9f3ca/jobs"
+                },
+                {
+                    "rel": "urn:textking:line_items",
+                    "href": "https://api.textking.dev/v1/project/19fe745b-3dcb-41dc-9f42-e01b3fe9f3ca/line-items"
+                },
+                {
+                    "rel": "urn:textking:billing_address",
+                    "href": "https://api.textking.dev/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+                }
+            ]
+        },
+        {
+            "id": "9f7f369f-670b-4bc0-8925-0344bfb68b70",
+            "number": null,
+            "name": "Another translation project",
+            "due_date": null,
+            "state": "prepared",
+            "currency": "EUR",
+            "net_price": 19.4,
+            "vat": 8,
+            "coupon_name": null,
+            "coupon_value": null,
+            "discount_customer": 0,
+            "discount_project": 0,
+            "affiliate_id": "api-test",
+            "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70"
+                },
+                {
+                    "rel": "urn:textking:jobs",
+                    "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/jobs"
+                },
+                {
+                    "rel": "urn:textking:line_items",
+                    "href": "https://api.textking.dev/v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70/line-items"
+                },
+                {
+                    "rel": "urn:textking:billing_address",
+                    "href": "https://api.textking.dev/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.textking.dev/v1/projects?page=1&per_page=2"
+        },
+        {
+            "rel": "next",
+            "href": "https://api.textking.dev/v1/projects?page=2&per_page=2"
+        }
+    ]
+}
+#+END_EXAMPLE
