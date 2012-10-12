@@ -1,0 +1,53 @@
+* GET /account/address/{addressId}
+Request: =GET /account/address/{addressId}=
+
+Returns a single billing addresses of the current customer with the given ID.
+
+** Request headers
+|Header|Description|
+|-+-|
+|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Accept| =application/json= or =application/xml= |
+
+** Response status codes
+|HTTP status|Description|
+|-+-|
+|200 Ok|Successful request.|
+|400 Bad Request|The address ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
+|404 Not Found|The address with the given ID does not exist.|
+
+** Example
+Load the billing address with the ID =9c6f23b6-167d-4b01-977f-4de799e3abf3=:
+
+#+BEGIN_EXAMPLE
+GET /v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3 HTTP/1.1
+Host: api.textking.com
+Accept: application/json
+Authorize: Bearer youraccesstoken
+#+END_EXAMPLE
+
+Response:
+#+BEGIN_EXAMPLE
+HTTP/1.1 200 Ok
+Content-Type: application/json; charset=utf-8
+
+{
+	"id": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
+	"company": "TEXTKING Deutschland GmbH",
+	"vat_number": "DE280599152",
+	"street": "Storkowerstr. 115",
+	"zip": "10407",
+	"city": "Berlin",
+	"country": "DE",
+	"firstname": "Jann-Martin",
+	"lastname": "Mauer",
+	"gender": "male",
+	"is_default": true,
+	"links": [
+		{
+			"rel": "self",
+			"href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+		}
+	]
+}
+#+END_EXAMPLE
