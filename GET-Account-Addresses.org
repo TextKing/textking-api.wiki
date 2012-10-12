@@ -36,6 +36,35 @@ HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
 
 {
-    
+    "page": 1,
+    "per_page": 100,
+    "total": 1,
+    "items": [
+        {
+            "id": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
+            "company": "TEXTKING Deutschland GmbH",
+            "vat_number": "DE280599152",
+            "street": "Storkowerstr. 115",
+            "zip": "10407",
+            "city": "Berlin",
+            "country": "DE",
+            "firstname": "Jann-Martin",
+            "lastname": "Mauer",
+            "gender": "male",
+            "is_default": true,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.textking.dev/v1/account/addresses?page=1&per_page=100"
+        }
+    ]
 }
 #+END_EXAMPLE
