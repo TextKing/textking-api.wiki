@@ -1,12 +1,24 @@
 * GET /projects
-
+Request: =GET /projects=
+Returns a collection of projects of the authorized user.
 
 ** Query parameters
 |Parameter|Description|
 |-+-|
-|per_page|Number of entries to return per request. Defaults to 100.|
-|page||
+|per_page|An integer value defining how many entries should be returned. Only values between 1 and 100 (both inclusive) are allowed. If not given, this defaults to 100.|
+|page|Return search results starting at a given page. Used for paging through more than one page of results.|
 |state|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
+
+** Request headers
+|Header|Description|
+|-+-|
+|Authorize|oAuth 2 autentication|
+|Accept| =application/json= or =application/xml= |
+
+** Response status codes
+|HTTP status|Description|
+|-+-|
+|200 Ok|Successful request|
 
 ** Example
 Load the first two projects with the status =prepared=:
