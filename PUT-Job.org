@@ -23,10 +23,10 @@ When updating a job you can set the following attributes:
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|201 Created|The project was successfully updated, the =Content-Location= header contains the URI of the updated project.|
+|201 Created|The job was successfully updated, the =Content-Location= header contains the URI of the updated job.|
 |400 Bad Request|The input data was incomplete or contained errors.|
-|403 Forbidden|You are not allowed to update the project, e.g. when the project's state is not =prepared=.|
-|404 Not Found|The project with the given ID does not exist.|
+|403 Forbidden|You are not allowed to update the job, e.g. when the corresponding project's state is not =prepared=.|
+|404 Not Found|The job or project with the given ID does not exist.|
 
 ** Example
 Set a new topic and briefing for the job with the ID =be2bdb76-afe4-4291-bb33-5f3e4019a05e=:
