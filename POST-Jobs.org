@@ -23,10 +23,10 @@ When creating a new job you can set the following attributes:
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|201 Created|The project was successfully created, the =Content-Location= header contains the URI of the created project.|
+|201 Created|The job was successfully created, the =Content-Location= header contains the URI of the created job.|
 |400 Bad Request|The input data was incomplete or contained errors.|
 |403 Forbidden|You are not allowed to update the job, e.g. when the project’s state is not prepared.|
-|404 Not Found|The project with the given ID does not exist.|
+|404 Not Found|The corresponding project with the given ID does not exist.|
 
 ** Example
 Add a new job for German to English translation to the project with the ID =bc141454-5949-401b-9c05-7591ee2f5624=. The job should be translated and corrected and has the topic "General".
