@@ -25,16 +25,16 @@ Returns a collection of line items for a project.
 Returns a collection of jobs for a project.
 
 *** [[GET-Job][GET /project/{projectId}/job/{jobId}]]
-Returns a specific job.
+Returns a single job with the given ID.
 
 *** [[POST-Jobs][POST /project/{projectId}/jobs]]
 Creates a new job for a project and returns the result.
 
 *** [[PUT-Job][PUT /project/{projectId}/job/{jobId}]]
-Updates a specific job.
+Updates an existing job with the given ID.
 
 *** [[DELETE-Job][DELETE /project/{projectId}/job/{jobId}]]
-Deletes a specific job.
+Deletes an existing job with the given ID.
 
 *** [[POST-Document][POST /project/{projectId}/job/{jobId}/document/{documentName}]]
 Uploads the translation document for a job.
@@ -50,7 +50,7 @@ Downloads the translated document for a job.
 Returns a collection of all available topics.
 
 *** [[GET-Topic][GET /topic/{topicId}]]
-Returns a specific topics.
+Returns a single topic with the given ID.
 
 ** Languages
 *** [[GET-SourceLanguages][GET /languages/source]]
@@ -67,4 +67,4 @@ Returns a single language with the given language code.
 Returns the list of billing addresses of the current customer.
 
 *** [[GET-Account_Address][GET /account/address/{addressId}]]
-Returns a specific billing addresses of the current customer.
+Returns a single billing addresses of the current customer with the given ID.
