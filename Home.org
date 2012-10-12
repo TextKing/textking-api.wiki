@@ -12,4 +12,4 @@ The TEXTKING API is a RESTful web service to access and manage translation proje
 - [[Authorization and authentication]]
 - [[Using the service]]
 - [[Accessing service resources]]
-- [[Usage samples]]
+- [[Usage examples]]
