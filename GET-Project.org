@@ -13,7 +13,7 @@ Returns a single project with the given ID.
 |HTTP status|Description|
 |-+-|
 |200 Ok|Successful request.|
-|400 Bad Request|The project ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
+|400 Bad Request|The project ID is not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
 |404 Not Found|The project with the given ID does not exist.|
 
 ** Example
