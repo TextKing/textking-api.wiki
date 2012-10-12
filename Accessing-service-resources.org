@@ -54,13 +54,13 @@ Returns a specific topics.
 
 ** Languages
 *** [[GET-SourceLanguages][GET /languages/source]]
-Returns a collection of all languages, that are available as source languages on TEXTKING.
+Returns a collection of all source languages supported by TEXTKING.
 
 *** [[GET-TargetLanguages][GET /languages/target]]
-Returns a collection of all languages, that are available as target languages on TEXTKING.
+Returns a collection of all target languages supported by TEXTKING.
 
-*** [[GET-Language][GET /language/{languageId}]]
-Returns a specific language.
+*** [[GET-Language][GET /language/{languageCode}]]
+Returns a single language with the given language code.
 
 ** Account
 *** [[GET-Account_Addresses][GET /account/addresses]]
