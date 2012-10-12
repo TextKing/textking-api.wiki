@@ -1,7 +1,7 @@
 * GET /projects
 Request: =GET /projects=
 
-Returns a collection of projects of the authorized user.
+Returns a collection of projects of the authorized customer.
 
 ** Query parameters
 |Parameter|Description|
