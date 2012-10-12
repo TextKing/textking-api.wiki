@@ -21,9 +21,9 @@ Returns a collection of additional line items for a project. Additional line ite
 |200 Ok|Successful request.|
 
 ** Example
-Load the additional line items for the project with the ID :
+Load the additional line items for the project with the ID =74114f98-49fd-488c-a244-701d2683bc6d=:
 #+BEGIN_EXAMPLE
-GET /v1/projects?state=prepared&per_page=2 HTTP/1.1
+GET /v1/project/74114f98-49fd-488c-a244-701d2683bc6d/line-items HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Authorize: Bearer youraccesstoken
@@ -47,7 +47,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "urn:textking:project",
-                    "href": "https://api.textking.dev/v1/project/74114f98-49fd-488c-a244-701d2683bc6d"
+                    "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d"
                 }
             ]
         },
@@ -59,7 +59,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "urn:textking:project",
-                    "href": "https://api.textking.dev/v1/project/74114f98-49fd-488c-a244-701d2683bc6d"
+                    "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d"
                 }
             ]
         }
@@ -67,7 +67,7 @@ Content-Type: application/json; charset=utf-8
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.dev/v1/project/74114f98-49fd-488c-a244-701d2683bc6d/line-items?page=1&per_page=100"
+            "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d/line-items?page=1&per_page=100"
         }
     ]
 }
