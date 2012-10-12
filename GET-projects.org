@@ -8,12 +8,12 @@ Returns a collection of projects of the authorized user.
 |-+-|
 |per_page|An integer value defining how many entries should be returned. Only values between 1 and 100 (both inclusive) are allowed. If not given, this defaults to 100.|
 |page|Return search results starting at a given page. Used for paging through more than one page of results.|
-|state|Filter projects by status: =prepared=, =running=, =finished=, =canceled=|
+|state|Filter projects by status: =prepared=, =running=, =finished=, =canceled= |
 
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|oAuth 2 authentication header|
+|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 
 ** Response status codes
@@ -50,7 +50,7 @@ Response:
             "coupon_value": null,
             "discount_customer": 0,
             "discount_project": 0,
-            "affiliate_id": "api-test",
+            "affiliate_id": null,
             "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
             "links": [
                 {
@@ -84,7 +84,7 @@ Response:
             "coupon_value": null,
             "discount_customer": 0,
             "discount_project": 0,
-            "affiliate_id": "api-test",
+            "affiliate_id": null,
             "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
             "links": [
                 {
