@@ -13,7 +13,7 @@ Returns a collection of projects of the authorized user.
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|oAuth 2 autentication|
+|Authorize|oAuth 2 authentication header|
 |Accept| =application/json= or =application/xml= |
 
 ** Response status codes
