@@ -64,24 +64,24 @@ Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-75
     "coupon_value": null,
     "discount_customer": 0,
     "discount_project": 0,
-    "affiliate_id": "api-test",
+    "affiliate_id": null,
     "billing_address": "9c6f23b6-167d-4b01-977f-4de799e3abf3",
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.dev/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2"
+            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2"
         },
         {
             "rel": "urn:textking:jobs",
-            "href": "https://api.textking.dev/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/jobs"
+            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/jobs"
         },
         {
             "rel": "urn:textking:line_items",
-            "href": "https://api.textking.dev/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/line-items"
+            "href": "https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/line-items"
         },
         {
             "rel": "urn:textking:billing_address",
-            "href": "https://api.textking.dev/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
+            "href": "https://api.textking.com/v1/account/address/9c6f23b6-167d-4b01-977f-4de799e3abf3"
         }
     ]
 }
