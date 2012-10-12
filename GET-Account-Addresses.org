@@ -24,7 +24,7 @@ Returns the list of billing addresses of the authorized customer.
 Load all billing addresses for the authorized customer:
 
 #+BEGIN_EXAMPLE
-GET /account/addresses HTTP/1.1
+GET /v1/account/addresses HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Authorize: Bearer youraccesstoken
