@@ -13,7 +13,7 @@ Returns a single billing addresses of the current customer with the given ID.
 |HTTP status|Description|
 |-+-|
 |200 Ok|Successful request.|
-|400 Bad Request|The address ID was not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
+|400 Bad Request|The address ID is not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
 |404 Not Found|The address with the given ID does not exist.|
 
 ** Example
