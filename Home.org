@@ -13,3 +13,6 @@ The TEXTKING API is a RESTful web service to access and manage translation proje
 - [[Using the service]]
 - [[Accessing service resources]]
 - [[Usage examples]]
+
+** Getting further help
+If you are having trouble using the API feel free to [[https://www.textking.com/ContactCustomer][contact us]]. If you find any issues or if you have an idea for improving the API feel free to open a new ticket here in the [[https://github.com/TextKing/textking-api/issues][issue tracking] of this GitHub project.
