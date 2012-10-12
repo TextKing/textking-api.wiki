@@ -19,7 +19,7 @@ Creates a new project with the state =prepared= and returns the result. When cre
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|201 Created|The project was successfully created, the =Location= header contains the URI of the created project|
+|201 Created|The project was successfully created, the =Content-Location= header contains the URI of the created project|
 |400 Bad Request|The input data was incomplete or contained errors.|
 
 ** Example
