@@ -23,9 +23,9 @@ Returns a collection of jobs for a project.
 |404 Not Found|The project with the given ID does not exist.|
 
 ** Example
-Load the jobs for the project with the ID =74114f98-49fd-488c-a244-701d2683bc6d=:
+Load the jobs for the project with the ID =bc141454-5949-401b-9c05-7591ee2f562=:
 #+BEGIN_EXAMPLE
-GET /v1/project/74114f98-49fd-488c-a244-701d2683bc6d/jobs HTTP/1.1
+GET /v1/project/bc141454-5949-401b-9c05-7591ee2f562/jobs HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Authorize: Bearer youraccesstoken
@@ -39,38 +39,79 @@ Content-Type: application/json; charset=utf-8
 {
     "page": 1,
     "per_page": 100,
-    "total": 1,
+    "total": 2,
     "items": [
         {
-            "id": "a1f3b955-1bda-462e-91e7-22e8981333cc",
-            "number": "EN1216954-01",
-            "name": "Alice-de.docx",
-            "source_language": "ara",
-            "target_language": "zho",
-            "quality": "translation-and-correction",
-            "topic": "8576549a-097f-45b3-8c59-fb3d6a03147d",
+            "id": "d0c30471-7c70-45d4-bcc1-a7773cb352bd",
+            "number": "EN1216947-01",
+            "name": "Alice-de.docx German > English",
+            "source_language": "deu",
+            "target_language": "eng",
+            "quality": "translation",
+            "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
             "briefing": null,
-            "state": "translation-pending",
-            "words": 2101,
-            "net_price": 455.92,
+            "state": "translation-delivered",
+            "words": 2,
+            "net_price": 0.22,
             "currency": "EUR",
-            "translations": null,
+            "is_active": true,
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d/job/a1f3b955-1bda-462e-91e7-22e8981333cc"
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd"
                 },
                 {
                     "rel": "urn:textking:project",
-                    "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d"
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624"
                 },
                 {
                     "rel": "urn:textking:document",
-                    "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d/job/a1f3b955-1bda-462e-91e7-22e8981333cc/document"
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/document"
+                },
+                {
+                    "rel": "urn:textking:translation",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/translation/7"
                 },
                 {
                     "rel": "urn:textking:topic",
-                    "href": "https://api.textking.com/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d"
+                    "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
+                }
+            ]
+        },
+        {
+            "id": "966d5389-4d0b-4456-b3dd-c25d64741067",
+            "number": "EN1216947-02",
+            "name": "Alice-de.docx German > English",
+            "source_language": "deu",
+            "target_language": "eng",
+            "quality": "translation-and-correction",
+            "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
+            "briefing": null,
+            "state": "translation-pending",
+            "words": 2097,
+            "net_price": 272.61,
+            "currency": "EUR",
+            "is_active": true,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/966d5389-4d0b-4456-b3dd-c25d64741067"
+                },
+                {
+                    "rel": "urn:textking:project",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624"
+                },
+                {
+                    "rel": "urn:textking:document",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/966d5389-4d0b-4456-b3dd-c25d64741067/document"
+                },
+                {
+                    "rel": "urn:textking:translation",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/966d5389-4d0b-4456-b3dd-c25d64741067/translation/4"
+                },
+                {
+                    "rel": "urn:textking:topic",
+                    "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
                 }
             ]
         }
@@ -78,7 +119,7 @@ Content-Type: application/json; charset=utf-8
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.com/v1/project/74114f98-49fd-488c-a244-701d2683bc6d/jobs?page=1&per_page=100"
+            "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/jobs?page=1&per_page=100"
         }
     ]
 }
