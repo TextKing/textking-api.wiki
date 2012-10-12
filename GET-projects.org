@@ -1,5 +1,6 @@
 * GET /projects
 Request: =GET /projects=
+
 Returns a collection of projects of the authorized user.
 
 ** Query parameters
