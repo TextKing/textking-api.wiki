@@ -34,6 +34,14 @@ HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
 
 {
-    
+    "code": "spa",
+    "name": "Spanish",
+    "localization_language": "eng",
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://api.textking.dev/v1/language/spa"
+        }
+    ]
 }
 #+END_EXAMPLE
