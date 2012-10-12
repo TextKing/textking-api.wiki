@@ -86,4 +86,4 @@ And the same error in XML format:
 #+END_EXAMPLE
 
 ** Cross-site access to the service
-The TEXTKING API supports [[http://www.w3.org/TR/cors/][CORS]] (Cross Origin Resource Sharing), so you can access the service directly via JavaScript in all browser that support CORS. Wikipedia has a list of [[http://en.wikipedia.org/wiki/Cross-origin_resource_sharing]browser engines supporting CORS]]. Most major browsers despite Internet Explorer support CORS at the moment, and Internet Explorer 10 will have complete CORS support, too.
+The TEXTKING API supports [[http://www.w3.org/TR/cors/][CORS]] (Cross Origin Resource Sharing), so you can access the service directly via JavaScript in all browser that support CORS. Wikipedia has a list of [[http://en.wikipedia.org/wiki/Cross-origin_resource_sharing][browser engines supporting CORS]]. Most major browsers despite Internet Explorer support CORS at the moment, and Internet Explorer 10 will have complete CORS support, too.
