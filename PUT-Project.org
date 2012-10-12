@@ -20,10 +20,10 @@ Updates an existing project with the given ID or changes its state. Only project
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|201 Created|The project was successfully updated, the =Content-Location= header contains the URI of the updated project|
-|400 Bad Request|The input data was incomplete or contained errors|
-|403 Forbidden|You are not allowed to update the project, e.g. when the project's state is not =prepared= |
-|404 Not Found|The project with the given ID does not exist|
+|201 Created|The project was successfully updated, the =Content-Location= header contains the URI of the updated project.|
+|400 Bad Request|The input data was incomplete or contained errors.|
+|403 Forbidden|You are not allowed to update the project, e.g. when the project's state is not =prepared=.|
+|404 Not Found|The project with the given ID does not exist.|
 
 
 ** Example
