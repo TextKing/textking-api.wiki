@@ -48,7 +48,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/afr"
+                    "href": "https://api.textking.com/v1/language/afr"
                 }
             ]
         },
@@ -59,7 +59,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/sqi"
+                    "href": "https://api.textking.com/v1/language/sqi"
                 }
             ]
         },
@@ -70,7 +70,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ara"
+                    "href": "https://api.textking.com/v1/language/ara"
                 }
             ]
         },
@@ -81,7 +81,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/aze"
+                    "href": "https://api.textking.com/v1/language/aze"
                 }
             ]
         },
@@ -92,7 +92,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/eus"
+                    "href": "https://api.textking.com/v1/language/eus"
                 }
             ]
         },
@@ -103,7 +103,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/bul"
+                    "href": "https://api.textking.com/v1/language/bul"
                 }
             ]
         },
@@ -114,7 +114,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/zho"
+                    "href": "https://api.textking.com/v1/language/zho"
                 }
             ]
         },
@@ -125,7 +125,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/zho"
+                    "href": "https://api.textking.com/v1/language/zho"
                 }
             ]
         },
@@ -136,7 +136,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/dan"
+                    "href": "https://api.textking.com/v1/language/dan"
                 }
             ]
         },
@@ -147,7 +147,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/deu"
+                    "href": "https://api.textking.com/v1/language/deu"
                 }
             ]
         },
@@ -158,7 +158,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/eng"
+                    "href": "https://api.textking.com/v1/language/eng"
                 }
             ]
         },
@@ -169,7 +169,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/est"
+                    "href": "https://api.textking.com/v1/language/est"
                 }
             ]
         },
@@ -180,7 +180,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/fin"
+                    "href": "https://api.textking.com/v1/language/fin"
                 }
             ]
         },
@@ -191,7 +191,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/fra"
+                    "href": "https://api.textking.com/v1/language/fra"
                 }
             ]
         },
@@ -202,7 +202,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/glg"
+                    "href": "https://api.textking.com/v1/language/glg"
                 }
             ]
         },
@@ -213,7 +213,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ell"
+                    "href": "https://api.textking.com/v1/language/ell"
                 }
             ]
         },
@@ -224,7 +224,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/heb"
+                    "href": "https://api.textking.com/v1/language/heb"
                 }
             ]
         },
@@ -235,7 +235,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/hin"
+                    "href": "https://api.textking.com/v1/language/hin"
                 }
             ]
         },
@@ -246,7 +246,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ind"
+                    "href": "https://api.textking.com/v1/language/ind"
                 }
             ]
         },
@@ -257,7 +257,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/gle"
+                    "href": "https://api.textking.com/v1/language/gle"
                 }
             ]
         },
@@ -268,7 +268,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/isl"
+                    "href": "https://api.textking.com/v1/language/isl"
                 }
             ]
         },
@@ -279,7 +279,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ita"
+                    "href": "https://api.textking.com/v1/language/ita"
                 }
             ]
         },
@@ -290,7 +290,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/jpn"
+                    "href": "https://api.textking.com/v1/language/jpn"
                 }
             ]
         },
@@ -301,7 +301,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/kaz"
+                    "href": "https://api.textking.com/v1/language/kaz"
                 }
             ]
         },
@@ -312,7 +312,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/cat"
+                    "href": "https://api.textking.com/v1/language/cat"
                 }
             ]
         },
@@ -323,7 +323,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/kor"
+                    "href": "https://api.textking.com/v1/language/kor"
                 }
             ]
         },
@@ -334,7 +334,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/hrv"
+                    "href": "https://api.textking.com/v1/language/hrv"
                 }
             ]
         },
@@ -345,7 +345,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/lat"
+                    "href": "https://api.textking.com/v1/language/lat"
                 }
             ]
         },
@@ -356,7 +356,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/lav"
+                    "href": "https://api.textking.com/v1/language/lav"
                 }
             ]
         },
@@ -367,7 +367,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/lit"
+                    "href": "https://api.textking.com/v1/language/lit"
                 }
             ]
         },
@@ -378,7 +378,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ltz"
+                    "href": "https://api.textking.com/v1/language/ltz"
                 }
             ]
         },
@@ -389,7 +389,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/mkd"
+                    "href": "https://api.textking.com/v1/language/mkd"
                 }
             ]
         },
@@ -400,7 +400,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/msa"
+                    "href": "https://api.textking.com/v1/language/msa"
                 }
             ]
         },
@@ -411,7 +411,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/mlt"
+                    "href": "https://api.textking.com/v1/language/mlt"
                 }
             ]
         },
@@ -422,7 +422,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/mar"
+                    "href": "https://api.textking.com/v1/language/mar"
                 }
             ]
         },
@@ -433,7 +433,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/nep"
+                    "href": "https://api.textking.com/v1/language/nep"
                 }
             ]
         },
@@ -444,7 +444,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/nld"
+                    "href": "https://api.textking.com/v1/language/nld"
                 }
             ]
         },
@@ -455,7 +455,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/nob"
+                    "href": "https://api.textking.com/v1/language/nob"
                 }
             ]
         },
@@ -466,7 +466,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/fas"
+                    "href": "https://api.textking.com/v1/language/fas"
                 }
             ]
         },
@@ -477,7 +477,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/pol"
+                    "href": "https://api.textking.com/v1/language/pol"
                 }
             ]
         },
@@ -488,7 +488,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/por"
+                    "href": "https://api.textking.com/v1/language/por"
                 }
             ]
         },
@@ -499,7 +499,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ron"
+                    "href": "https://api.textking.com/v1/language/ron"
                 }
             ]
         },
@@ -510,7 +510,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/rus"
+                    "href": "https://api.textking.com/v1/language/rus"
                 }
             ]
         },
@@ -521,7 +521,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/san"
+                    "href": "https://api.textking.com/v1/language/san"
                 }
             ]
         },
@@ -532,7 +532,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/gla"
+                    "href": "https://api.textking.com/v1/language/gla"
                 }
             ]
         },
@@ -543,7 +543,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/swe"
+                    "href": "https://api.textking.com/v1/language/swe"
                 }
             ]
         },
@@ -554,7 +554,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/srp"
+                    "href": "https://api.textking.com/v1/language/srp"
                 }
             ]
         },
@@ -565,7 +565,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/nso"
+                    "href": "https://api.textking.com/v1/language/nso"
                 }
             ]
         },
@@ -576,7 +576,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/slk"
+                    "href": "https://api.textking.com/v1/language/slk"
                 }
             ]
         },
@@ -587,7 +587,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/slv"
+                    "href": "https://api.textking.com/v1/language/slv"
                 }
             ]
         },
@@ -598,7 +598,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/spa"
+                    "href": "https://api.textking.com/v1/language/spa"
                 }
             ]
         },
@@ -609,7 +609,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ces"
+                    "href": "https://api.textking.com/v1/language/ces"
                 }
             ]
         },
@@ -620,7 +620,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/tur"
+                    "href": "https://api.textking.com/v1/language/tur"
                 }
             ]
         },
@@ -631,7 +631,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/ukr"
+                    "href": "https://api.textking.com/v1/language/ukr"
                 }
             ]
         },
@@ -642,7 +642,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/hun"
+                    "href": "https://api.textking.com/v1/language/hun"
                 }
             ]
         },
@@ -653,7 +653,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/urd"
+                    "href": "https://api.textking.com/v1/language/urd"
                 }
             ]
         },
@@ -664,7 +664,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/vie"
+                    "href": "https://api.textking.com/v1/language/vie"
                 }
             ]
         },
@@ -675,7 +675,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/cym"
+                    "href": "https://api.textking.com/v1/language/cym"
                 }
             ]
         },
@@ -686,7 +686,7 @@ Content-Type: application/json; charset=utf-8
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.dev/v1/language/bel"
+                    "href": "https://api.textking.com/v1/language/bel"
                 }
             ]
         }
@@ -694,7 +694,7 @@ Content-Type: application/json; charset=utf-8
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.dev/v1/languages/target?page=1&per_page=100"
+            "href": "https://api.textking.com/v1/languages/target?page=1&per_page=100"
         }
     ]
 }
