@@ -14,6 +14,7 @@ Returns a collection of all source languages supported by TEXTKING.
 |-+-|
 |Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
+|Accept-Language|The language in which the localized language codes are returned. Currently the API supports =de= and =en= as valid language codes.|
 
 ** Response status codes
 |HTTP status|Description|
@@ -21,11 +22,12 @@ Returns a collection of all source languages supported by TEXTKING.
 |200 Ok|Successful request.|
 
 ** Example
-Load the complete list if source languages:
+Load the complete list of source languages in German:
 #+BEGIN_EXAMPLE
 GET /v1/languages/source HTTP/1.1
 Host: api.textking.com
 Accept: application/json
+Accept-Language: de
 Authorize: Bearer youraccesstoken
 #+END_EXAMPLE
 
