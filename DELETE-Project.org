@@ -12,6 +12,7 @@ Deletes an existing project with the given ID. Only projects in the state prepar
 |HTTP status|Description|
 |-+-|
 |204 Not Content|The project was successfully deleted. The response does not contain a body.|
+|400 Bad Request|The project ID is not a valid [[http://tools.ietf.org/html/rfc4122][UUID]].|
 |403 Forbidden|You are not allowed to delete the project, e.g. when the project's state is not =prepared=.|
 |404 Not Found|The project with the given ID does not exist.|
 
