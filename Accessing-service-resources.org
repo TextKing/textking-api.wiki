@@ -12,10 +12,10 @@ Returns a single project with the given ID.
 Creates a new project and returns the result.
 
 *** [[PUT-Project][PUT /project/{projectId}]]
-Updates a specific project or changes its status.
+Updates an existing project with the given ID or changes its state.
 
 *** [[DELETE-project][DELETE /project/{projectId}]]
-Deletes a specific project.
+Deletes an existing project with the given ID.
 
 *** [[GET-LineItems][GET /project/{projectId}/lineitems]]
 Returns a collection of line items for a project.
