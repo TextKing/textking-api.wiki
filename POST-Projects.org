@@ -1,7 +1,12 @@
 * POST /projects
 Request: =POST /projects=
 
-Creates a new project with the state =prepared= and returns the result.
+Creates a new project with the state =prepared= and returns the result. When creating a new project you can set the following attributes:
+
+ - =name=: The project name (required, can be any non-empty string).
+ - =due_date=: The due date of your project.
+ - =coupon_name=: Redeem a TEXTKING coupon.
+ - =affiliate_id=: Set your TEXTKING Affiliate ID, if you have one.
 
 ** Request headers
 |Header|Description|
