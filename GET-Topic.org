@@ -14,7 +14,7 @@ Returns a single topic area with the given ID.
 |HTTP status|Description|
 |-+-|
 |200 Ok|Successful request.|
-|400 Bad Request|The topic ID was not a valid UUID.|
+|400 Bad Request|The topic ID is not a valid UUID.|
 |404 Not Found|The topic with the given ID does not exist.|
 
 ** Example
