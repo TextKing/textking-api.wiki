@@ -17,7 +17,7 @@ Updates an existing project with the given ID or changes its state.
 *** [[DELETE-project][DELETE /project/{projectId}]]
 Deletes an existing project with the given ID.
 
-*** [[GET-LineItems][GET /project/{projectId}/lineitems]]
+*** [[GET-LineItems][GET /project/{projectId}/line-items]]
 Returns a collection of line items for a project.
 
 ** Jobs
