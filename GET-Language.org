@@ -40,7 +40,7 @@ Content-Type: application/json; charset=utf-8
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.dev/v1/language/spa"
+            "href": "https://api.textking.com/v1/language/spa"
         }
     ]
 }
