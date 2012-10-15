@@ -1,7 +1,7 @@
 * GET /project/{projectId}/job/{jobId}/document
 Request: =GET /project/{projectId}/job/{jobId}/document=
 
-Downloads the source document for a job. The document will be transfered as binary data in the response body.
+Downloads the source document for a job. The document will be transferred as binary data in the response body.
 
 ** Request headers
 |Header|Description|
