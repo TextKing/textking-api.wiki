@@ -15,9 +15,9 @@ TEXTKING supports a variety of different document formats. Currently this includ
 |HTTP status|Description|
 |-+-|
 |201 Created|The document was successfully uploaded, the =Content-Location= header contains the URI of the uploaded document.|
-|400 Bad Request||
-|404 Not Found||
-|406 Not Acceptable||
+|400 Bad Request|There was a problem processing the input data.|
+|404 Not Found|The job or project with the given ID does not exist.|
+|406 Not Acceptable|The posted content type is not supported.|
 
 ** Example
 Upload a new plain text document named =MyFile.txt= as source document for the job with the ID =d0c30471-7c70-45d4-bcc1-a7773cb352bd=:
