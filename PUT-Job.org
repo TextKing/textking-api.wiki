@@ -23,7 +23,7 @@ When updating a job you can set the following attributes:
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|201 Created|The job was successfully updated, the =Content-Location= header contains the URI of the updated job.|
+|200 Ok|The job was successfully updated, the =Content-Location= header contains the URI of the updated job.|
 |400 Bad Request|The input data was incomplete or contained errors.|
 |403 Forbidden|You are not allowed to update the job, e.g. when the corresponding project's state is not =prepared=.|
 |404 Not Found|The job or project with the given ID does not exist.|
@@ -46,7 +46,7 @@ Authorize: Bearer youraccesstoken
 
 Response:
 #+BEGIN_EXAMPLE
-HTTP/1.1 201 Created
+HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
 Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679
 Content-Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679
