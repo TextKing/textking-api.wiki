@@ -35,6 +35,7 @@ Response:
 #+BEGIN_EXAMPLE
 HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
+Content-Language: de
 
 {
     "page": 1,
