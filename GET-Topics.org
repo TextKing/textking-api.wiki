@@ -56,7 +56,7 @@ Content-Language: de
         {
             "id": "c68cd090-a5ae-4b5e-b514-f70046177844",
             "name": "Bauwesen, Immobilien",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
@@ -67,7 +67,7 @@ Content-Language: de
         {
             "id": "3f8067b4-d859-4c24-a1ba-ad13eeade3ab",
             "name": "Finanzen",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
@@ -78,7 +78,7 @@ Content-Language: de
         {
             "id": "23e59a46-2937-4800-ae0a-5a61b33bca6e",
             "name": "Kunst / Kultur",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
@@ -89,7 +89,7 @@ Content-Language: de
         {
             "id": "7926b2ad-3215-4a8d-82a9-977ed15615a8",
             "name": "Marketing",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
