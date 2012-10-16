@@ -6,8 +6,8 @@ Updates an existing job with the given ID. You can only modify jobs if the job's
 When updating a job you can set the following attributes:
 
  - =name=: The job name (required, can be any non-empty string).
- - =source_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639-2/T]] language code of the source language (required).
- - =target_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639-2/T]] language code of the target language (required).
+ - =source_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the source language (required).
+ - =target_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the target language (required).
  - =quality=: The type of translation, can be either =translation= or =translation-and-correction" (required).
  - =topic=: Any topic ID
  - =briefing=: A string containing further briefing information for the job.
@@ -55,8 +55,8 @@ Content-Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-75
     "id": "3bfaa57a-7385-4fec-ae1a-ba2c6bea5679",
     "number": null,
     "name": "My new translation job DE -> EN",
-    "source_language": "deu",
-    "target_language": "eng",
+    "source_language": "de",
+    "target_language": "en",
     "quality": "translation",
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
     "briefing": "Some remarks for the translator",
