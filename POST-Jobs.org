@@ -40,8 +40,8 @@ Authorize: Bearer youraccesstoken
 
 {
     "name": "My new translation job DE -> EN",
-    "source_language": "deu",
-    "target_language": "eng",
+    "source_language": "de",
+    "target_language": "en",
     "quality": "translation-and-correction",
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
     "briefing": "Some remarks for the translator",
@@ -60,8 +60,8 @@ Content-Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-75
     "id": "3bfaa57a-7385-4fec-ae1a-ba2c6bea5679",
     "number": null,
     "name": "My new translation job DE -> EN",
-    "source_language": "deu",
-    "target_language": "eng",
+    "source_language": "de",
+    "target_language": "en",
     "quality": "translation",
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
     "briefing": "Some remarks for the translator",
