@@ -32,11 +32,12 @@ Response:
 #+BEGIN_EXAMPLE
 HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
+Content-Language: de
 
 {
     "id": "8576549a-097f-45b3-8c59-fb3d6a03147d",
     "name": "Technik / Technologie",
-    "localization_language": "deu",
+    "localization_language": "de",
     "links": [
         {
             "rel": "self",
