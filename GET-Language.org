@@ -1,7 +1,7 @@
 * GET /language/{languageCode}
 Request: =GET /language/{languageCode}=
 
-Returns a single language with the given [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639-2/T]] language code.
+Returns a single language with the given [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code.
 
 ** Request headers
 |Header|Description|
@@ -14,14 +14,14 @@ Returns a single language with the given [[http://www.loc.gov/standards/iso639-2
 |HTTP status|Description|
 |-+-|
 |200 Ok|Successful request.|
-|400 Bad Request|The language code is not a valid [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639-2/T]] language code.|
+|400 Bad Request|The language code is not a valid [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code.|
 |404 Not Found|The language with the given language code does not exist.|
 
 ** Example
 Load details for the Spanish language, localized in English:
 
 #+BEGIN_EXAMPLE
-GET /v1/language/spa HTTP/1.1
+GET /v1/language/es HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Accept-Language: en
@@ -32,15 +32,16 @@ Response:
 #+BEGIN_EXAMPLE
 HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
+Content-Language: en
 
 {
-    "code": "spa",
+    "code": "es",
     "name": "Spanish",
-    "localization_language": "eng",
+    "localization_language": "en",
     "links": [
         {
             "rel": "self",
-            "href": "https://api.textking.com/v1/language/spa"
+            "href": "https://api.textking.com/v1/language/es"
         }
     ]
 }
