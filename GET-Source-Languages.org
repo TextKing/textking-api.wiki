@@ -40,654 +40,357 @@ Content-Language: de
 {
     "page": 1,
     "per_page": 100,
-    "total": 59,
+    "total": 32,
     "items": [
         {
-            "code": "afr",
-            "name": "Afrikaans",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/afr"
-                }
-            ]
-        },
-        {
-            "code": "sqi",
+            "code": "sq",
             "name": "Albanisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/sqi"
+                    "href": "https://api.textking.com/v1/language/sq"
                 }
             ]
         },
         {
-            "code": "ara",
+            "code": "ar",
             "name": "Arabisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ara"
+                    "href": "https://api.textking.com/v1/language/ar"
                 }
             ]
         },
         {
-            "code": "aze",
-            "name": "Azeri",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/aze"
-                }
-            ]
-        },
-        {
-            "code": "eus",
-            "name": "Baskische",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/eus"
-                }
-            ]
-        },
-        {
-            "code": "bul",
+            "code": "bg",
             "name": "Bulgarisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/bul"
+                    "href": "https://api.textking.com/v1/language/bg"
                 }
             ]
         },
         {
-            "code": "zho",
+            "code": "zh-TW",
             "name": "Chinesisch (traditionell)",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/zho"
+                    "href": "https://api.textking.com/v1/language/zh-TW"
                 }
             ]
         },
         {
-            "code": "zho",
+            "code": "zh-CN",
             "name": "Chinesisch (vereinfacht)",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/zho"
+                    "href": "https://api.textking.com/v1/language/zh-CN"
                 }
             ]
         },
         {
-            "code": "dan",
+            "code": "da",
             "name": "Dänisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/dan"
+                    "href": "https://api.textking.com/v1/language/da"
                 }
             ]
         },
         {
-            "code": "deu",
+            "code": "de",
             "name": "Deutsch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/deu"
+                    "href": "https://api.textking.com/v1/language/de"
                 }
             ]
         },
         {
-            "code": "eng",
+            "code": "en",
             "name": "Englisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/eng"
+                    "href": "https://api.textking.com/v1/language/en"
                 }
             ]
         },
         {
-            "code": "est",
+            "code": "et",
             "name": "Estnisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/est"
+                    "href": "https://api.textking.com/v1/language/et"
                 }
             ]
         },
         {
-            "code": "fin",
+            "code": "fi",
             "name": "Finnisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/fin"
+                    "href": "https://api.textking.com/v1/language/fi"
                 }
             ]
         },
         {
-            "code": "fra",
+            "code": "fr",
             "name": "Französisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/fra"
+                    "href": "https://api.textking.com/v1/language/fr"
                 }
             ]
         },
         {
-            "code": "glg",
-            "name": "Galizisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/glg"
-                }
-            ]
-        },
-        {
-            "code": "ell",
+            "code": "el",
             "name": "Griechisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ell"
+                    "href": "https://api.textking.com/v1/language/el"
                 }
             ]
         },
         {
-            "code": "heb",
-            "name": "Hebräisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/heb"
-                }
-            ]
-        },
-        {
-            "code": "hin",
-            "name": "Hindi",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/hin"
-                }
-            ]
-        },
-        {
-            "code": "ind",
-            "name": "Indonesisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ind"
-                }
-            ]
-        },
-        {
-            "code": "gle",
-            "name": "Irish",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/gle"
-                }
-            ]
-        },
-        {
-            "code": "isl",
-            "name": "Isländisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/isl"
-                }
-            ]
-        },
-        {
-            "code": "ita",
+            "code": "it",
             "name": "Italienisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ita"
+                    "href": "https://api.textking.com/v1/language/it"
                 }
             ]
         },
         {
-            "code": "jpn",
+            "code": "ja",
             "name": "Japanisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/jpn"
+                    "href": "https://api.textking.com/v1/language/ja"
                 }
             ]
         },
         {
-            "code": "kaz",
-            "name": "Kasachisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/kaz"
-                }
-            ]
-        },
-        {
-            "code": "cat",
-            "name": "Katalanisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/cat"
-                }
-            ]
-        },
-        {
-            "code": "kor",
+            "code": "ko",
             "name": "Koreanisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/kor"
+                    "href": "https://api.textking.com/v1/language/ko"
                 }
             ]
         },
         {
-            "code": "hrv",
+            "code": "hr",
             "name": "Kroatisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/hrv"
+                    "href": "https://api.textking.com/v1/language/hr"
                 }
             ]
         },
         {
-            "code": "lat",
-            "name": "Latein",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/lat"
-                }
-            ]
-        },
-        {
-            "code": "lav",
+            "code": "lv",
             "name": "Lettisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/lav"
+                    "href": "https://api.textking.com/v1/language/lv"
                 }
             ]
         },
         {
-            "code": "lit",
-            "name": "Litauisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/lit"
-                }
-            ]
-        },
-        {
-            "code": "ltz",
-            "name": "Luxemburgisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ltz"
-                }
-            ]
-        },
-        {
-            "code": "mkd",
-            "name": "Makedonisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/mkd"
-                }
-            ]
-        },
-        {
-            "code": "msa",
-            "name": "Malaiisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/msa"
-                }
-            ]
-        },
-        {
-            "code": "mlt",
-            "name": "Malteser",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/mlt"
-                }
-            ]
-        },
-        {
-            "code": "mar",
-            "name": "Marathi",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/mar"
-                }
-            ]
-        },
-        {
-            "code": "nep",
-            "name": "Nepali",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/nep"
-                }
-            ]
-        },
-        {
-            "code": "nld",
+            "code": "nl",
             "name": "Niederländisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/nld"
+                    "href": "https://api.textking.com/v1/language/nl"
                 }
             ]
         },
         {
-            "code": "nob",
+            "code": "nb",
             "name": "Norwegisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/nob"
+                    "href": "https://api.textking.com/v1/language/nb"
                 }
             ]
         },
         {
-            "code": "fas",
-            "name": "Persisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/fas"
-                }
-            ]
-        },
-        {
-            "code": "pol",
+            "code": "pl",
             "name": "Polnisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/pol"
+                    "href": "https://api.textking.com/v1/language/pl"
                 }
             ]
         },
         {
-            "code": "por",
+            "code": "pt",
             "name": "Portugiesisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/por"
+                    "href": "https://api.textking.com/v1/language/pt"
                 }
             ]
         },
         {
-            "code": "ron",
+            "code": "ro",
             "name": "Rumänisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ron"
+                    "href": "https://api.textking.com/v1/language/ro"
                 }
             ]
         },
         {
-            "code": "rus",
+            "code": "ru",
             "name": "Russisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/rus"
+                    "href": "https://api.textking.com/v1/language/ru"
                 }
             ]
         },
         {
-            "code": "san",
-            "name": "Sanskrit",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/san"
-                }
-            ]
-        },
-        {
-            "code": "gla",
-            "name": "Schottisch-Gälisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/gla"
-                }
-            ]
-        },
-        {
-            "code": "swe",
+            "code": "sv",
             "name": "Schwedisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/swe"
+                    "href": "https://api.textking.com/v1/language/sv"
                 }
             ]
         },
         {
-            "code": "srp",
+            "code": "sr",
             "name": "Serbisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/srp"
+                    "href": "https://api.textking.com/v1/language/sr"
                 }
             ]
         },
         {
-            "code": "nso",
-            "name": "Sesotho sa Leboa",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/nso"
-                }
-            ]
-        },
-        {
-            "code": "slk",
+            "code": "sk",
             "name": "Slowakisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/slk"
+                    "href": "https://api.textking.com/v1/language/sk"
                 }
             ]
         },
         {
-            "code": "slv",
+            "code": "sl",
             "name": "Slowenisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/slv"
+                    "href": "https://api.textking.com/v1/language/sl"
                 }
             ]
         },
         {
-            "code": "spa",
+            "code": "es",
             "name": "Spanisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/spa"
+                    "href": "https://api.textking.com/v1/language/es"
                 }
             ]
         },
         {
-            "code": "ces",
+            "code": "cs",
             "name": "Tschechisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ces"
+                    "href": "https://api.textking.com/v1/language/cs"
                 }
             ]
         },
         {
-            "code": "tur",
+            "code": "tr",
             "name": "Türkisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/tur"
+                    "href": "https://api.textking.com/v1/language/tr"
                 }
             ]
         },
         {
-            "code": "ukr",
+            "code": "uk",
             "name": "Ukrainisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/ukr"
+                    "href": "https://api.textking.com/v1/language/uk"
                 }
             ]
         },
         {
-            "code": "hun",
+            "code": "hu",
             "name": "Ungarisch",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
-                    "href": "https://api.textking.com/v1/language/hun"
-                }
-            ]
-        },
-        {
-            "code": "urd",
-            "name": "Urdu",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/urd"
-                }
-            ]
-        },
-        {
-            "code": "vie",
-            "name": "Vietnamesisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/vie"
-                }
-            ]
-        },
-        {
-            "code": "cym",
-            "name": "Walisisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/cym"
-                }
-            ]
-        },
-        {
-            "code": "bel",
-            "name": "Weißrussisch",
-            "localization_language": "deu",
-            "links": [
-                {
-                    "rel": "self",
-                    "href": "https://api.textking.com/v1/language/bel"
+                    "href": "https://api.textking.com/v1/language/hu"
                 }
             ]
         }
