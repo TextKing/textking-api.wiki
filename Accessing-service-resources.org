@@ -42,7 +42,7 @@ Uploads the translation document for a job.
 *** [[GET-Document][GET /project/{projectId}/job/{jobId}/document]]
 Downloads the translation document for a job.
 
-*** [[GET-Translation][GET /project/{projectId}/job/{jobId}/translation/{revision}]]
+*** [[GET-Translation][GET /project/{projectId}/job/{jobId}/translation]]
 Downloads the translated document for a job.
 
 ** Topics
