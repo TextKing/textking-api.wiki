@@ -19,6 +19,7 @@ Downloads the source document for a job. The document will be transferred as bin
 |-+-|
 |Content-Type|The content type of the source document.|
 |Content-Disposition|Always =attachment; filename={filename}=, where ={filename}= indicates the file name of the downloaded document.|
+|Last-Modified|The date the document was last modified.|
 
 ** Example
 Download the source document for the job with the ID =d0c30471-7c70-45d4-bcc1-a7773cb352bd=, where the source document is a plain text file:
@@ -34,6 +35,7 @@ Response:
 HTTP/1.1 200 Ok
 Content-Type: text/plain
 Content-Disposition: attachment; filename=MyFile.txt
+Last-Modified: Tue, 14 Aug 2012 10:53:14 GMT
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 #+END_EXAMPLE
