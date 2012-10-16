@@ -35,6 +35,7 @@ Response:
 #+BEGIN_EXAMPLE
 HTTP/1.1 200 Ok
 Content-Type: application/json; charset=utf-8
+Content-Language: de
 
 {
     "page": 1,
@@ -44,7 +45,7 @@ Content-Type: application/json; charset=utf-8
         {
             "id": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
             "name": "Allgemein",
-            "localization_language": "deu",
+            "localization_language": "de",
             "links": [
                 {
                     "rel": "self",
