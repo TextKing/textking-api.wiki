@@ -67,7 +67,7 @@ Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-75
 #+END_EXAMPLE
 
 ** Add a job to the project
-Now we have to add a new job to the project. For this use the following POST request to [[POST Jobs][v1/project/{projectId}/jobs]].
+Now we have to add a new job to the project. For this use the [[POST Jobs][POST request to v1/project/{projectId}/jobs]] below, but make sure to adjust the project ID in the request URL to the one you got when creating the project. You can find out more about the allowed values for the source and target language and the topic by inspecting the [[GET Source Languages][/v1/languages/source]], [[GET Target Languages][/v1/languages/target]] and [[GET Topics][/v1/topics]] resources.
 
 #+BEGIN_EXAMPLE
 POST /v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/jobs HTTP/1.1
@@ -98,7 +98,7 @@ Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-75
     "id": "3bfaa57a-7385-4fec-ae1a-ba2c6bea5679",
     "number": null,
     "name": "My new translation job DE -> EN",
-    "source_language": "de",
+    "source_language": "fr",
     "target_language": "en",
     "quality": "translation",
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
