@@ -1,5 +1,5 @@
 * Home
-The TEXTKING Translation API is a RESTful web service to access and manage translation projects on [[http://www.textking.com][textking.com]]. 
+The TEXTKING Translation API is a RESTful web service to access and manage translation projects on [[http://www.textking.com][textking.com]]. You can use the translation API to integrate high quality human translation into your own software and streamline your translation workflow.
 
 ** Use cases
 - Get information about your prepared, running and completed translation projects.
