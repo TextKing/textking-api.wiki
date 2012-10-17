@@ -147,6 +147,8 @@ Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429
 Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679/document
 #+END_EXAMPLE
 
+** Check the translation costs
+
 ** Start the translation
 
 ** Check the translation status and download the translated document
