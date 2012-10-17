@@ -82,8 +82,7 @@ Authorize: Bearer youraccesstoken
     "target_language": "fr",
     "quality": "translation-and-correction",
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
-    "briefing": "Some remarks for the translator",
-    "is_active": true,
+    "briefing": "Some remarks for the translator"
 }
 #+END_EXAMPLE
 
