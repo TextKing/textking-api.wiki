@@ -128,6 +128,8 @@ Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-75
 ** Upload the translation document to the project
 The translation job we have added just sets the basic parameters for the translation, such as the languages and the topic area. But we still have to provide an actual text to be translated. In the following request we upload a plain text document with the file name "MyFile.txt", but TEXTKING supports a variety of other file formats, including Microsoft Office (.doc, .docx, .xls, .xlsx, .pptx), Open Document (.odt), Adobe Indesign (.idml) and HTML and XML.
 
+To add a file, just [[POST Document][POST it to the /document resource]] of the job we created previously. The document itself is included in the request body. Make sure to set a sensible file name in the URL and include a correct Content-Type header.
+
 #+BEGIN_EXAMPLE
 POST /v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679/document/MyFile.txt HTTP/1.1
 Host: api.textking.com
@@ -137,7 +139,8 @@ Authorize: Bearer youraccesstoken
 Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her, and to wonder what was going to happen next. First, she tried to look down and make out what she was coming to, but it was too dark to see anything: then she looked at the sides of the well, and noticed that they were filled with cupboards and book-shelves: here and there she saw maps and pictures hung upon pegs. She took down a jar from one of the shelves as she passed: it was labelled “ORANGE MARMALADE,” but to her great disappointment it was empty: she did not like to drop the jar, for fear of killing somebody underneath, so managed to put it into one of the cupboards as she fell past it.
 #+END_EXAMPLE
 
-Response:
+The following response will tell you, that the document has been successfully uploaded:
+
 #+BEGIN_EXAMPLE
 HTTP/1.1 201 Created
 Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2/job/3bfaa57a-7385-4fec-ae1a-ba2c6bea5679/document
