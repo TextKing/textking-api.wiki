@@ -8,7 +8,7 @@ When creating a new job you can set the following attributes:
  - =name=: The job name (required, can be any non-empty string).
  - =source_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the source language (required).
  - =target_language=: The [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the target language (required).
- - =quality=: The type of translation, can be either =translation= or =translation-and-correction" (required).
+ - =quality=: The type of translation, can be either =translation= or =translation-and-correction= (required).
  - =topic=: Any topic ID
  - =briefing=: A string containing further briefing information for the job.
  - =is_active=: A boolean flag indicating whether this job is active or not. Inactive jobs will be ignored when the project is started and will not get translated. Default =true=.
