@@ -4,9 +4,14 @@
 The TEXTKING API supports [[http://www.w3.org/TR/cors/][CORS]] (Cross Origin Resource Sharing), so you can access the service directly via JavaScript in all browsers that support CORS. Wikipedia has a list of [[http://en.wikipedia.org/wiki/Cross-origin_resource_sharing][browser engines supporting CORS]]. Most major browsers despite Internet Explorer support CORS at the moment, and Internet Explorer 10 will have complete CORS support, too.
 
 ** JSONP
-The TEXTKING API also supports [[http://www.json-p.org/][JSONP] for cross-site access in older browsers without support for CORS. In order to get a web service result as JSONP you have to add a `jsonp={mycallback}` query parameter to the request URI. A GET request to `https://api.textking.com/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d?jsonp=parseResponse` will return the following response (formatted for better readability):
+The TEXTKING API also supports [[http://www.json-p.org/][JSONP]] for cross-site access to public resources in older browsers without support for CORS.
 
-{
+*Attention:* JSONP is only supported for public, readonly resources such as topics and languages. You can not use JSONP to perform authenticated calls.
+
+In order to get a web service result as JSONP you have to add a =jsonp={mycallback}= query parameter to the request URI. A GET request to =https://api.textking.com/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d?jsonp=parseResponse= will return the following response (formatted for better readability):
+
+#+BEGIN_EXAMPLE
+parseResponse({
     "id": "8576549a-097f-45b3-8c59-fb3d6a03147d",
     "name": "Technik / Technologie",
     "localization_language": "de",
@@ -16,4 +21,13 @@ The TEXTKING API also supports [[http://www.json-p.org/][JSONP] for cross-site a
             "href": "https://api.textking.dev/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d"
         }
     ]
-}
+});
+#+END_EXAMPLE
+
+Inside your JavaScript code you can perform the requests using a JSONP library such as [[https://github.com/IntoMethod/Lightweight-JSONP][Lightweight JSONP]]. The requests above can be implemented using Lightweight JSONP with the following code:
+
+#+BEGIN_EXAMPLE
+JSONP.get('https://api.textking.com/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d', {}, function(response) {
+	console.log(response);
+}, "jsonp");
+#+END_EXAMPLE
