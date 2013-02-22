@@ -24,7 +24,6 @@ GET /v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Accept-Language: de
-Authorize: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
