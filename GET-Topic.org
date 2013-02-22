@@ -1,12 +1,11 @@
 * GET /topic/{topicId}
 Request: =GET /topic/{topicId}=
 
-Returns a single topic area with the given ID.
+Returns a single topic area with the given ID. This endpoint is public and does not require authorization.
 
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Accept-Language|The language in which the localized topic area name is returned. Currently the API supports =de= and =en= as valid language codes.|
 
