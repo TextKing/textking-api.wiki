@@ -1,12 +1,11 @@
 * GET /language/{languageCode}
 Request: =GET /language/{languageCode}=
 
-Returns a single language with the given [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code.
+Returns a single language with the given [[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code. This endpoint is public and does not require authorization.
 
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Accept-Language|The language in which the localized language name is returned. Currently the API supports =de= and =en= as valid language codes.|
 
