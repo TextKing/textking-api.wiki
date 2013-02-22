@@ -23,7 +23,7 @@ Returns price information for a specific number of words for all available quali
 |400 Bad Request|Invalid language codes or wrong parameter formats.|
 
 ** Example
-Load details for the Spanish language, localized in English:
+Return the pricing for the translation of 200 words from German to English with the topic area “Technology / Engineering”:
 
 #+BEGIN_EXAMPLE
 GET /v1/price-info?words=200&source-language=de&target-language=en&topic=8576549a-097f-45b3-8c59-fb3d6a03147d HTTP/1.1
