@@ -6,7 +6,7 @@ The TEXTKING API supports [[http://www.w3.org/TR/cors/][CORS]] (Cross Origin Res
 ** JSONP
 The TEXTKING API also supports [[http://www.json-p.org/][JSONP]] for cross-site access to public resources in older browsers without support for CORS.
 
-*Attention:* JSONP is only supported for public, readonly resources such as topics and languages. You can not use JSONP to perform authenticated calls.
+*Attention:* JSONP is only supported for public, readonly resources such as topics and languages. You can not use JSONP to perform authenticated requests or requests using a HTTP method other than GET.
 
 In order to get a web service result as JSONP you have to add a =jsonp={mycallback}= query parameter to the request URI. A GET request to =https://api.textking.com/v1/topic/8576549a-097f-45b3-8c59-fb3d6a03147d?jsonp=parseResponse= will return the following response (formatted for better readability):
 
