@@ -1,7 +1,7 @@
 * GET /languages/source
-Request: =GET GET /languages/source=
+Request: =GET /languages/source=
 
-Returns a collection of all source languages supported by TEXTKING.
+Returns a collection of all source languages supported by TEXTKING. This endpoint is public and does not require authorization.
 
 ** Query parameters
 |Parameter|Description|
@@ -12,7 +12,6 @@ Returns a collection of all source languages supported by TEXTKING.
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Accept-Language|The language in which the localized language names are returned. Currently the API supports =de= and =en= as valid language codes.|
 
