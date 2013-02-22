@@ -62,6 +62,13 @@ Returns a collection of all target languages supported by TEXTKING.
 *** [[GET-Language][GET /language/{languageCode}]]
 Returns a single language with the given language code.
 
+** Pricing
+*** [[GET-Price-Info][GET /price-info]]
+Return price information for a specific number of words.
+
+*** [[POST-Price-Info][POST/price-info]]
+Return price information for a document.
+
 ** Account
 *** [[GET-Account-Addresses][GET /account/addresses]]
 Returns the list of billing addresses of the current customer.
