@@ -1,5 +1,5 @@
 * GET /price-info
-Request: =GET /price-info
+Request: =GET /price-info=
 
 Returns price information for a specific number of words for all available quality levels. This endpoint is public and does not require authorization.
 
