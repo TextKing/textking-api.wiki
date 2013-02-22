@@ -29,7 +29,6 @@ Return the pricing for the translation of 200 words from German to English with 
 GET /v1/price-info?words=200&source-language=de&target-language=en&topic=8576549a-097f-45b3-8c59-fb3d6a03147d HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Accept-Language: en
 #+END_EXAMPLE
 
 Response:
