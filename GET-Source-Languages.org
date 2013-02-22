@@ -27,7 +27,6 @@ GET /v1/languages/source HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Accept-Language: de
-Authorize: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
