@@ -22,7 +22,7 @@ Load the project with the ID =9f7f369f-670b-4bc0-8925-0344bfb68b70=:
 GET /v1/project/9f7f369f-670b-4bc0-8925-0344bfb68b70 HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
