@@ -16,7 +16,7 @@ When updating a job you can set the following attributes:
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Content-Type| The content type of the posted data (=application/json= or =application/xml=)|
 
@@ -36,7 +36,7 @@ PUT /v1/bc141454-5949-401b-9c05-7591ee2f5624/job/be2bdb76-afe4-4291-bb33-5f3e401
 Host: api.textking.com
 Accept: application/json
 Content-Type: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 
 {
     "topic": "49353ab0-fdbf-4e1c-a063-cdf4aad98782",
