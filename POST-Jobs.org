@@ -16,7 +16,7 @@ When creating a new job you can set the following attributes:
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Content-Type| The content type of the posted data (=application/json= or =application/xml=)|
 
@@ -36,7 +36,7 @@ POST /v1/project/bc141454-5949-401b-9c05-7591ee2f5624/jobs HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Content-Type: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 
 {
     "name": "My new translation job DE -> EN",
