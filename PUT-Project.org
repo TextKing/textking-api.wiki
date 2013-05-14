@@ -35,7 +35,7 @@ PUT /v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2 HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Content-Type: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 
 {
     "due_date": "2012-11-17",
