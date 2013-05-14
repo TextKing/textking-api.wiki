@@ -12,7 +12,7 @@ Returns the list of billing addresses of the authorized customer.
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 
 ** Response status codes
@@ -27,7 +27,7 @@ Load all billing addresses for the authorized customer:
 GET /v1/account/addresses HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
