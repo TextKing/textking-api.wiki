@@ -15,7 +15,7 @@ When you set the project state to =running=, TEXTKING will assign suitable trans
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 |Content-Type| The content type of the posted data (=application/json= or =application/xml=)|
 
