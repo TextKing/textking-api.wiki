@@ -27,7 +27,7 @@ Load the first two projects with the status =prepared=:
 GET /v1/projects?state=prepared&per_page=2 HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
