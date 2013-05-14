@@ -8,7 +8,7 @@ TEXTKING supports a variety of different document formats. Currently this includ
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Content-Type| The content type of the posted data. Can be any content type supported by TEXTKING.|
 
 ** Response status codes
@@ -26,7 +26,7 @@ Upload a new plain text document named =MyFile.txt= as source document for the j
 POST /v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/document/MyFile.txt HTTP/1.1
 Host: api.textking.com
 Content-Type: text/plain
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 #+END_EXAMPLE
