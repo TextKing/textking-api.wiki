@@ -3,6 +3,18 @@ Request: =GET /project/{projectId}/job/{jobId}=
 
 Returns a single job with the given ID for a specific project.
 
+** Job states
+A job can be in one of the following states.
+
+|Name|Description|
+|-+-|
+|new|The job has been created and the corresponding project is no yet started|
+|translation-pending|The job is being translated|
+|translation-delivered|The translation has been delivered and is available for download|
+|revision-requested|You have requested a revision of the delivered translation|
+|completed|The translated job has been accepted by you and is completed|
+|canceled|The job has been canceled|
+
 ** Request headers
 |Header|Description|
 |-+-|
