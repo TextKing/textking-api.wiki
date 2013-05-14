@@ -1,7 +1,7 @@
 * DELETE /project/{projectId}/job/{jobId}
 Request: =DELETE /project/{projectId}/job/{jobId}=
 
-Deletes an existing job with the given ID. Jobs can obly be deleted, when the corresponding project’s state is =prepared=.
+Deletes an existing job with the given ID. Jobs can only be deleted, when the corresponding project’s state is =prepared=.
 
 ** Request headers
 |Header|Description|
