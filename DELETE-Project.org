@@ -1,7 +1,7 @@
 * DELETE /project/{projectId}
 Request: =DELETE /project/{projectId}=
 
-Deletes an existing project with the given ID. Only projects in the state prepared can be deleted.
+Deletes an existing project with the given ID. Only projects in the state =prepared= can be deleted.
 
 ** Request headers
 |Header|Description|
