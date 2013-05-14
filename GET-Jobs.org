@@ -12,7 +12,7 @@ Returns a collection of jobs for a project.
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 
 ** Response status codes
@@ -28,7 +28,7 @@ Load the jobs for the project with the ID =bc141454-5949-401b-9c05-7591ee2f562=:
 GET /v1/project/bc141454-5949-401b-9c05-7591ee2f562/jobs HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
