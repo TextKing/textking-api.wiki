@@ -3,6 +3,15 @@ Request: =GET /project/{projectId}=
 
 Returns a single project with the given ID.
 
+** Project states
+A project can be in one of the following states.
+|Header|Description|
+|-+-|
+|prepared|The project has been created but is not yet activated|
+|running|The project has been activated and is currently being translated|
+|finished|The project is completely translated|
+|canceled|The project was canceled|
+
 ** Request headers
 |Header|Description|
 |-+-|
