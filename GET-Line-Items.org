@@ -12,7 +12,7 @@ Returns a collection of additional line items for a project. Additional line ite
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 |Accept| =application/json= or =application/xml= |
 
 ** Response status codes
@@ -28,7 +28,7 @@ Load the additional line items for the project with the ID =74114f98-49fd-488c-a
 GET /v1/project/74114f98-49fd-488c-a244-701d2683bc6d/line-items HTTP/1.1
 Host: api.textking.com
 Accept: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
