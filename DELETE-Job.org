@@ -6,7 +6,7 @@ Deletes an existing job with the given ID. Jobs can obly be deleted, when the co
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 
 ** Response status codes
 |HTTP status|Description|
@@ -22,7 +22,7 @@ Delete the job with the ID =be2bdb76-afe4-4291-bb33-5f3e4019a05e=:
 #+BEGIN_EXAMPLE
 DELETE /v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/be2bdb76-afe4-4291-bb33-5f3e4019a05e HTTP/1.1
 Host: api.textking.com
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 #+END_EXAMPLE
 
 Response:
