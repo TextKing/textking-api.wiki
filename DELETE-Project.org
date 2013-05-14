@@ -6,7 +6,7 @@ Deletes an existing project with the given ID. Only projects in the state prepar
 ** Request headers
 |Header|Description|
 |-+-|
-|Authorize|[[Authorization and authentication][oAuth 2 authentication header]]|
+|Authorization|[[Authorization and authentication][oAuth 2 authentication header]]|
 
 ** Response status codes
 |HTTP status|Description|
