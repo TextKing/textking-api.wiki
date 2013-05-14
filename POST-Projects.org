@@ -29,7 +29,7 @@ POST /v1/projects HTTP/1.1
 Host: api.textking.com
 Accept: application/json
 Content-Type: application/json
-Authorize: Bearer youraccesstoken
+Authorization: Bearer youraccesstoken
 
 {
     "name": "My Translation Project",
