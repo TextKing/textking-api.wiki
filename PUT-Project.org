@@ -12,6 +12,8 @@ Updates an existing project with the given ID or changes its state. Only project
 
 When you set the project state to =running=, TEXTKING will assign suitable translators to the project and begin translating all of the project's jobs. The project state will change to =finished= once all jobs have been translated.
 
+*Be careful, setting the project state to running will actually inform our project management to accept and carry out your translation order. To avoid being billed while testing the service please [[https://www.textking.com/ContactCustomer][contact us]] beforehand.*
+
 ** Request headers
 |Header|Description|
 |-+-|
