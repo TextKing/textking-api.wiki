@@ -150,5 +150,25 @@ Content-Location: https://api.textking.com/v1/project/29163f4f-7c8f-4baf-adf3-75
 ** Check the translation costs
 
 ** Start the translation
+In order to start a translation the state of the translation project must be set to =running=.
+
+*Be careful, setting the project state to running will actually inform our project management to accept and carry out your translation order. To avoid being billed while testing the service please [[https://www.textking.com/ContactCustomer][contact us]] beforehand.*
+
+To update the project state send a [[PUT Project][PUT request to the project resource]]:
+
+#+BEGIN_EXAMPLE
+PUT /v1/project/29163f4f-7c8f-4baf-adf3-753c1df429c2 HTTP/1.1
+Host: api.textking.com
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer youraccesstoken
+
+{
+    "due_date": "2012-11-17",
+    "state": "running"
+}
+#+END_EXAMPLE
+
+The response body contains the updated project. If you want to cancel the project instead of starting it set the state to =canceled=.
 
 ** Check the translation status and download the translated document
