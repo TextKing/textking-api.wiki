@@ -24,7 +24,7 @@ When you set the project state to =running=, TEXTKING will assign suitable trans
 ** Response status codes
 |HTTP status|Description|
 |-+-|
-|200 Ok|The project was successfully updated, the =Content-Location= header contains the URI of the updatedjob.|
+|200 Ok|The project was successfully updated, the =Content-Location= header contains the URI of the updated project.|
 |400 Bad Request|The input data was incomplete or contained errors.|
 |403 Forbidden|You are not allowed to update the job, e.g. when the project’s state is not prepared.|
 |404 Not Found|The corresponding project with the given ID does not exist.|
