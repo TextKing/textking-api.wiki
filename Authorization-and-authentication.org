@@ -45,6 +45,8 @@ The authorization code you got in the last step should now be used to obtain an 
 |redirect_uri|Exactly the same redirect URI you specified in step 2|
 |offline_access|OPTIONAL If set to 1, the access token will be valid indefinitely. If you don't set this parameter the access token will expire after 30 days, but it can be renewed using the refresh token (see below.)|
 
+*Note:* Make sure you properly urlencode all the parameter values. The client ID and client secret can contain special characters, e.g. a '+' sign, and the server will not accept the parameter if not encoded properly.
+
 Example request:
 #+BEGIN_EXAMPLE
 POST /oauth/token HTTP/1.1
