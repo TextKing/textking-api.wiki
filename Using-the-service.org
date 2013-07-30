@@ -1,4 +1,3 @@
-*Using the service
 ** Accessing the service
 All requests to the TEXTKING Rest Service are below the base URL https://api.textking.com/v1, where =v1= specifies the version of the service.
 
