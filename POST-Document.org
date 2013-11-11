@@ -1,7 +1,7 @@
 * POST  /project/{projectId}/job/{jobId}/document/{documentName}
 Request: =POST  /project/{projectId}/job/{jobId}/document/{documentName}=
 
-Uploads a new source document for translation to a job. Each job can have exactly one document. If the job already had a source document it will be overwritten by this request. The content type of the uploaded document should be specified withthe =Content-Type= header, the document itself is directly posted in the request body.
+Uploads a new source document for translation to a job. Each job can have exactly one document. If the job already had a source document it will be overwritten by this request. The content type of the uploaded document should be specified with the =Content-Type= header, the document itself is directly posted in the request body.
 
 TEXTKING supports a variety of different document formats. Currently this includes docx, doc, xlsx, xls, pptx, idml, rtf, odt, html, txt and xml.
 
