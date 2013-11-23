@@ -6,9 +6,9 @@ Returns price information for a document for all available quality levels. The d
 ** Query parameters
 |Parameter|Description|
 |-+-|
-|source_language|[[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the source language.|
-|target_language|[[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the target language.|
-|topic|Topic UUID.|
+|source_language|[[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the source language (required).|
+|target_language|[[http://www.loc.gov/standards/iso639-2/php/code_list.php][ISO 639]] language code of the target language (required).|
+|topic|Topic UUID (optional).|
 
 ** Request headers
 |Header|Description|
