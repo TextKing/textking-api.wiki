@@ -6,6 +6,7 @@ The TEXTKING Translation API is a RESTful web service to access and manage trans
 - Create and commission new translation projects
 - Upload documents for translation in various file formats
 - Perform a cost analysis for uploaded documents
+- Get informed about the state of a translation in progress
 - Download the translated documents
 
 ** Documentation
