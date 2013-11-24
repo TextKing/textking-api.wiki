@@ -20,6 +20,9 @@ Deletes an existing project with the given ID.
 *** [[GET-Line-Items][GET /project/{projectId}/line-items]]
 Returns a collection of line items for a project.
 
+*** [[GET-Project-Coupon][GET /project/{projectId}/coupon]]
+Returns information about a coupon redeemed for a project.
+
 ** Jobs
 *** [[GET-Jobs][GET /project/{projectId}/jobs]]
 Returns a collection of jobs for a project.
@@ -44,6 +47,22 @@ Downloads the translation document for a job.
 
 *** [[GET-Translation][GET /project/{projectId}/job/{jobId}/translation]]
 Downloads the translated document for a job.
+
+** Callbacks
+*** [[GET-Job-Callbacks][GET /project/{projectId}/job/{jobId}/callbacks]]
+Returns a collection of callbacks registered for a job.
+
+*** [[GET-Job-Callback][GET /project/{projectId}/job/{jobId}/callback/{callbackId}]]
+Returns information about a single callback registered for a job.
+
+*** [[POST-Job-Callback][POST /project/{projectId}/job/{jobId}/callbacks]]
+Registers a new callback for a job and returns the result.
+
+*** [[PUT-Job-Callback][PUT /project/{projectId}/job/{jobId}/callback/{callbackId}]]
+Updates an existing callback for a job.
+
+*** [[DELETE-Job-Callback][DELETE /project/{projectId}/job/{jobId}/callback/{callbackId}]]
+Removes an existing callback for a job.
 
 ** Topics
 *** [[GET-Topics][GET /topics]]
