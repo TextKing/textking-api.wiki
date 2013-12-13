@@ -75,6 +75,10 @@ Content-Type: application/json; charset=utf-8
                 {
                     "rel": "urn:textking:topic",
                     "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
+                },
+                {
+                    "rel": "urn:textking:callbacks",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/d0c30471-7c70-45d4-bcc1-a7773cb352bd/callbacks"
                 }
             ]
         },
@@ -112,6 +116,10 @@ Content-Type: application/json; charset=utf-8
                 {
                     "rel": "urn:textking:topic",
                     "href": "https://api.textking.com/v1/topic/49353ab0-fdbf-4e1c-a063-cdf4aad98782"
+                },
+                {
+                    "rel": "urn:textking:callbacks",
+                    "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/966d5389-4d0b-4456-b3dd-c25d64741067/callbacks"
                 }
             ]
         }
