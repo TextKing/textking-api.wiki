@@ -13,9 +13,9 @@ Registers a callback with the following attributes:
    - `revision-requested`
    - `completed`
    - `canceled`
-- `extra_data` *(optional)*: Any JSON object. This will be passed back to the callback URL.
+- `extra_data` *(optional)*: Any string. This will be passed back to the callback URL.
 
-TEXT**KING** will send a POST request to this callback URL once the job changes to `trigger_state`. The POST request will contain the following JSON encoded data:
+TEXT**KING** will send a POST request to this callback URL once the job changes to `trigger_state`. The POST request will contain the following `application/x-www-form-urlencoded` encoded data:
 
 - `project_id`: The project ID
 - `job_id`: The job ID
@@ -35,9 +35,7 @@ Authorization: Bearer youraccesstoken
 {
   "url": "http://example.com/callback-handler",
   "trigger_state": "translation-delivered",
-  "extra_data": {
-    "custom_value": "Extra data will be passed back to your callback handler"
-  }
+  "extra_data": "String that will be passed back to your callback handler"
 }
 ```
 
@@ -55,7 +53,17 @@ Content-Location: https://api.textking.com/v1/project/bc141454-5949-401b-9c05-75
   "trigger_state": "translation-delivered",
   "extra_data": {
     "custom_value": "Extra data will be passed back to your callback handler"
-  }
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/be2bdb76-afe4-4291-bb33-5f3e4019a05e/callback/b48200ac-df99-4f47-ae31-f9a506759ac3"
+    },
+    {
+      "rel": "urn:textking:job",
+      "href": "https://api.textking.com/v1/project/bc141454-5949-401b-9c05-7591ee2f5624/job/be2bdb76-afe4-4291-bb33-5f3e4019a05e"
+    }
+  ]
 }
 ```
 
@@ -65,14 +73,7 @@ Once the translation gets delivered the callback URL will be called as follows:
 POST /callback-handler HTTP/1.1
 
 Host: example.com
-Content-Type: application/json
+Content-Type: application/x-www-form-urlencoded
 
-{
-  "project_id": "bc141454-5949-401b-9c05-7591ee2f5624",
-  "job_id": "be2bdb76-afe4-4291-bb33-5f3e4019a05e",
-  "extra_data": {
-    "custom_value": "Extra data will be passed back to your callback handler"
-  }
-}
-
+project_id=bc141454-5949-401b-9c05-7591ee2f5624&job_id=be2bdb76-afe4-4291-bb33-5f3e4019a05e&extra_data=String that will be passed back to your callback handler
 ```
